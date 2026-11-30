@@ -1,0 +1,53 @@
+{
+  "ajustes": [
+    {
+      "clave": "lema",
+      "valor": "Buenos días con alegría"
+    },
+    {
+      "clave": "subtitulo",
+      "valor": "Un cole casi centenario de Torredonjimeno, con las puertas abiertas."
+    },
+    {
+      "clave": "direccion",
+      "valor": "C. Cristóbal Colón, 92 · 23650 Torredonjimeno (Jaén)"
+    },
+    {
+      "clave": "telefono",
+      "valor": "953 366 230"
+    },
+    {
+      "clave": "email",
+      "valor": "correo@ejemplo.es"
+    },
+    {
+      "clave": "menu_comedor",
+      "valor": ""
+    },
+    {
+      "clave": "libro_mes",
+      "valor": ""
+    },
+    {
+      "clave": "calendario_texto",
+      "valor": ""
+    },
+    {
+      "clave": "buzon_texto",
+      "valor": ""
+    }
+  ],
+  "portada": [
+    {
+      "desde": "2026-09-01",
+      "noticias": 3,
+      "entradas": 3
+    }
+  ],
+  "avisos": [],
+  "noticias": [],
+  "blog": [],
+  "docentes": [],
+  "programas": [],
+  "servicios": []
+}
