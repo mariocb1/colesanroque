@@ -1,14 +1,14 @@
 backend:
   name: github
-  repo: TU_USUARIO/TU_REPOSITORIO
+  repo: mariocb1/colesanroque
   branch: main
-  base_url: https://TU-WORKER.TU-CUENTA.workers.dev
+  base_url: https://decap-proxy.mariocb12.workers.dev
   auth_endpoint: auth
 
 media_folder: "img/subidas"
 public_folder: "img/subidas"
-site_url: https://TU_USUARIO.github.io/TU_REPOSITORIO/
-display_url: https://TU_USUARIO.github.io/TU_REPOSITORIO/
+site_url: https://colesanroque.pages.dev/
+display_url: https://colesanroque.pages.dev/
 locale: es
 
 collections:
