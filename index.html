@@ -87,7 +87,7 @@ async function cargar(){const D={};try{const j=await(await fetch("data/site.json
 const vis=(a,hoy)=>a.filter(x=>(x.estado=="Portada"||x.estado=="Archivo")&&x.fecha<=hoy).sort((a,b)=>b.fecha.localeCompare(a.fecha));
 const portada=a=>a.filter(x=>x.estado=="Portada");
 const foto=u=>{u=(u||"").trim();const m=u.match(/[-\w]{25,}/);return /drive\.google|docs\.google/.test(u)&&m?"https://lh3.googleusercontent.com/d/"+m[0]:u};const fotos=n=>(n.fotos||"").split(/[\s;]+/).filter(Boolean).map(foto);
-const tarjeta=n=>`<article class="post"><div class="ph">${fotos(n)[0]?`<img src="${H(fotos(n)[0])}" alt="" loading="lazy">`:H(n.emoji||"⭐")}</div><div class="t"><span class="etq">${H(n.etiqueta)} · ${fd(n.fecha)}${n.video?" 🎬":""}</span><h3><a href="#" data-i="${n.i}">${H(n.titulo)}</a></h3><p>${H(n.resumen)}</p></div></article>`;
+const tarjeta=n=>`<article class="post"><div class="ph">${fotos(n)[0]?`<img src="${H(fotos(n)[0])}" alt="" loading="lazy">`:H(n.emoji||"⭐")}</div><div class="t"><span class="etq">${H(n.etiqueta)} · ${fd(n.fecha)}${(n.video||n.video_enlace)?" 🎬":""}</span><h3><a href="#" data-i="${n.i}">${H(n.titulo)}</a></h3><p>${H(n.resumen)}</p></div></article>`;
 function archivo(id,items){const p=$(id),ch=p.querySelector(".chips"),q=p.querySelector("input"),L=p.querySelector(".lista");let et="Todas";
 const tags=["Todas",...new Set(items.map(x=>x.etiqueta))];
 const pinta=()=>{L.innerHTML=items.filter(x=>(et=="Todas"||x.etiqueta==et)&&(x.titulo+(x.resumen||"")+(x.texto||"")).toLowerCase().includes(q.value.toLowerCase())).map(x=>`<div class="row"><span class="fecha">${fd(x.fecha)}</span><div><b><a href="#" data-i="${x.i}">${H(x.emoji)} ${H(x.titulo)}</a></b>${H(x.resumen||x.texto)} <span class="etq">${H(x.etiqueta)}</span></div></div>`).join("")||"<p>No hay resultados.</p>"};
@@ -115,7 +115,16 @@ chips($("#cursos"),cu,ar);
 $("#fam").innerHTML=[["🍽️","Menú del comedor",A.menu_comedor],["📖","Libro del mes de Roque",A.libro_mes],["🗓️","Calendario escolar",A.calendario_texto],["💬","Buzón de sugerencias",A.buzon_texto]].map(c=>`<div class="card"><b style="font-size:1.6rem">${c[0]}</b><h3>${c[1]}</h3>${H(c[2])}</div>`).join("");
 if(SOLO){document.body.classList.add("solo");document.querySelectorAll("#home>*").forEach(e=>e.hidden=e.id!=SOLO)}
 route()});
-function abre(i){const n=ALL[i];$("#dlgc").innerHTML=`<span class="etq">${H(n.etiqueta)} · ${fd(n.fecha)}</span><h2>${H(n.titulo)}</h2>${n.video?`<video controls preload="metadata" playsinline src="${H(n.video)}" style="width:100%;border-radius:10px;margin:6px 0"></video>`:""}${fotos(n).map(u=>`<img src="${H(u)}" alt="" style="max-width:100%;border-radius:10px;margin:6px 0" loading="lazy">`).join("")}${(n.texto_completo||n.resumen||"").split(/\n+/).map(p=>`<p>${H(p)}</p>`).join("")}${n.enlace?`<p><a href="${H(n.enlace)}">Más información</a></p>`:""}`;$("#dlg").showModal()}
+function videoHTML(n){
+ if(n.video)return `<video controls preload="metadata" playsinline src="${H(n.video)}" style="width:100%;border-radius:10px;margin:6px 0"></video>`;
+ const u=(n.video_enlace||"").trim();if(!u)return "";
+ let m=u.match(/(?:youtube\.com\/watch\?v=|youtu\.be\/)([\w-]{11})/);
+ if(m)return `<iframe src="https://www.youtube-nocookie.com/embed/${m[1]}" style="width:100%;aspect-ratio:16/9;border:0;border-radius:10px" allowfullscreen></iframe>`;
+ m=u.match(/drive\.google\.com\/file\/d\/([\w-]+)/);
+ if(m)return `<iframe src="https://drive.google.com/file/d/${m[1]}/preview" style="width:100%;aspect-ratio:16/9;border:0;border-radius:10px" allow="autoplay" allowfullscreen></iframe>`;
+ return "";
+}
+function abre(i){const n=ALL[i];$("#dlgc").innerHTML=`<span class="etq">${H(n.etiqueta)} · ${fd(n.fecha)}</span><h2>${H(n.titulo)}</h2>${videoHTML(n)}${fotos(n).map(u=>`<img src="${H(u)}" alt="" style="max-width:100%;border-radius:10px;margin:6px 0" loading="lazy">`).join("")}${(n.texto_completo||n.resumen||"").split(/\n+/).map(p=>`<p>${H(p)}</p>`).join("")}${n.enlace?`<p><a href="${H(n.enlace)}">Más información</a></p>`:""}`;$("#dlg").showModal()}
 document.addEventListener("click",e=>{const a=e.target.closest("[data-i]");if(a){e.preventDefault();abre(+a.dataset.i)}});
 function route(){const h=location.hash.slice(1),ar=h=="noticias"||h=="entradas";$("#home").hidden=ar;$("#p-noticias").hidden=h!="noticias";$("#p-entradas").hidden=h!="entradas";if(ar)scrollTo(0,0);else if(h)setTimeout(()=>document.getElementById(h)?.scrollIntoView(),30)}
 addEventListener("hashchange",route);
