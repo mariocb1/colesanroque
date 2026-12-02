@@ -47,7 +47,7 @@ button.card{text-align:left;font:inherit;cursor:pointer}button.card:hover{backgr
 dialog{border:3px solid var(--noche);border-radius:16px;max-width:480px;padding:22px}dialog::backdrop{background:#3f1d6e88}
 footer{background:var(--noche);color:#dfe9f7;padding:28px 0;font-size:.95rem}footer img{height:60px;float:left;margin-right:16px}
 @media(max-width:760px){.hero .wrap{grid-template-columns:1fr}nav{margin:0}}
-.post .ph img{width:100%;height:100%;object-fit:cover}.post h3 a{color:var(--tinta);text-decoration:none}.post h3 a:hover{text-decoration:underline}dialog{width:min(560px,94vw);max-height:90vh;overflow:auto}.row a{color:var(--noche)}
+.post .ph{height:150px;overflow:hidden;display:flex;align-items:center;justify-content:center;position:relative}.post .ph img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;display:block}.post h3 a{color:var(--tinta);text-decoration:none}.post h3 a:hover{text-decoration:underline}dialog{width:min(560px,94vw);max-height:90vh;overflow:auto}.row a{color:var(--noche)}
 .solo header,.solo footer,.solo .hero,.solo #demo{display:none}.solo .tablon{margin-top:46px}.solo section{padding:24px 0}
 .doc .av{width:70px;height:70px;border-radius:50%;object-fit:cover;display:block;margin:0 auto 8px}
 </style></head><body>
@@ -120,7 +120,7 @@ $("#serv").innerHTML=D.servicios.map(s=>`<div class="card"><b style="font-size:1
 const ETAPAS=["Equipo directivo","Infantil","Primaria","Especialistas","Apoyo"];
 const tarjetasDocentes=e=>D.docentes.map(d=>{const asig=(d.asignaciones||[]).filter(a=>e=="Todo el equipo"||a.etapa==e);if(!asig.length)return "";return `<div class="card doc">${d.foto?`<img class="av" src="${H(d.foto)}" alt="">`:`<i>${H(d.nombre[0])}</i>`}<b>${H(d.nombre)}</b><br>${asig.map(a=>H(a.cargo)).join("<br>")}</div>`}).join("");
 chips($("#etapas"),["Todo el equipo",...ETAPAS],e=>$("#doc").innerHTML=tarjetasDocentes(e));
-const cu=[...new Set(D.fichas.map(f=>f.curso))];const ar=c=>{const f=D.fichas.filter(x=>x.curso==c),as=[...new Set(f.map(x=>x.area))];$("#bocata").textContent=c.includes("año")?"¡Vamos a jugar y aprender!":"¡A por las fichas, campeones!";$("#areas").innerHTML=as.map(a=>`<div class="area"><h3>${H(a)}</h3>${f.filter(x=>x.area==a).map(x=>`<a href="${H(x.enlace)}" target="_blank">${H(x.titulo)}</a>`).join("")}</div>`).join("")};
+const cu=["3 años","4 años","5 años","1º","2º","3º","4º","5º","6º"];const ar=c=>{const f=D.fichas.filter(x=>x.curso==c),as=[...new Set(f.map(x=>x.area))];$("#bocata").textContent=c.includes("año")?"¡Vamos a jugar y aprender!":"¡A por las fichas, campeones!";$("#areas").innerHTML=as.length?as.map(a=>`<div class="area"><h3>${H(a)}</h3>${f.filter(x=>x.area==a).map(x=>`<a href="${H(x.enlace)}" target="_blank">${H(x.titulo)}</a>`).join("")}</div>`).join(""):`<p class="pend">Próximamente</p>`};
 chips($("#cursos"),cu,ar);
 $("#fam").innerHTML=[["🍽️","Menú del comedor",A.menu_comedor],["📖","Libro del mes de Roque",A.libro_mes],["🗓️","Calendario escolar",A.calendario_texto],["💬","Buzón de sugerencias",A.buzon_texto]].map(c=>`<div class="card"><b style="font-size:1.6rem">${c[0]}</b><h3>${c[1]}</h3>${H(c[2])}</div>`).join("");
 if(SOLO){document.body.classList.add("solo");document.querySelectorAll("#home>*").forEach(e=>e.hidden=e.id!=SOLO)}
