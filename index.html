@@ -84,7 +84,15 @@ let ALL=[];const SOLO=new URLSearchParams(location.search).get("solo");
 const fd=f=>new Date(f+"T12:00").toLocaleDateString("es-ES",{day:"numeric",month:"short",year:"numeric"});
 function csv(t){const r=[];let f="",w=[],q=0;for(let i=0;i<t.length;i++){const c=t[i];if(q){if(c=='"'){if(t[i+1]=='"'){f+='"';i++}else q=0}else f+=c}else if(c=='"')q=1;else if(c==","){w.push(f);f=""}else if(c=="\n"){w.push(f);r.push(w);w=[];f=""}else if(c!="\r")f+=c}if(f||w.length){w.push(f);r.push(w)}
 const h=r.shift().map(x=>x.trim().toLowerCase());return r.filter(x=>x.some(v=>v.trim())).map(x=>{const o=Object.fromEntries(h.map((k,i)=>[k,(x[i]||"").trim()]));const m=!o.fecha&&(o["marca temporal"]||"").match(/(\d+)\/(\d+)\/(\d+)/);if(m)o.fecha=`${m[3]}-${m[2].padStart(2,"0")}-${m[1].padStart(2,"0")}`;return o})}
-async function cargar(){const D={};try{const j=await(await fetch("data/site.json?v="+Date.now())).json();Object.assign(D,DEMO,j);D.demo=false}catch(e){Object.assign(D,DEMO);D.demo=true}return D}
+async function cargar(){
+ const F={ajustes:"data/ajustes.json",avisos:"data/avisos.json",noticias:"data/noticias.json",blog:"data/blog.json",portada:"data/portada.json",docentes:"data/docentes.json",programas:"data/programas.json",servicios:"data/servicios.json",fichas:"data/fichas.json"};
+ const D={};let demo=false;
+ await Promise.all(Object.keys(F).map(async k=>{try{const r=await fetch(F[k]+"?v="+Date.now());if(!r.ok)throw 0;let j=await r.json();D[k]=j.items||j}catch(e){D[k]=DEMO[k];demo=true}}));
+ D.ajustes=Array.isArray(D.ajustes)?D.ajustes:Object.entries(D.ajustes).map(([clave,valor])=>({clave,valor}));
+ const norm=n=>({...n,fotos:n.fotos||n.imagen||"",texto_completo:n.texto_completo||n.texto||"",resumen:n.resumen||""});
+ D.noticias=D.noticias.map(norm);D.blog=D.blog.map(norm);
+ D.avisos=D.avisos.map(a=>({...a,urgente:(a.urgente===true||a.urgente==="SI")?"SI":"NO"}));
+ D.demo=demo;return D}
 const vis=(a,hoy)=>a.filter(x=>(x.estado=="Portada"||x.estado=="Archivo")&&x.fecha<=hoy).sort((a,b)=>b.fecha.localeCompare(a.fecha));
 const portada=a=>a.filter(x=>x.estado=="Portada");
 const foto=u=>{u=(u||"").trim();const m=u.match(/[-\w]{25,}/);return /drive\.google|docs\.google/.test(u)&&m?"https://lh3.googleusercontent.com/d/"+m[0]:u};const fotos=n=>(n.fotos||"").split(/[\s;]+/).filter(Boolean).map(foto);

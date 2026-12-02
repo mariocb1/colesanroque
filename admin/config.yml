@@ -1,45 +1,58 @@
 backend:
   name: github
-  repo: TU_USUARIO/TU_REPOSITORIO
+  repo: mariocb1/colesanroque
   branch: main
-  base_url: https://TU-WORKER.TU-CUENTA.workers.dev
+  base_url: https://decap-proxy.mariocb12.workers.dev
   auth_endpoint: auth
 
-media_folder: "img/subidas"
-public_folder: "img/subidas"
-site_url: https://TU_USUARIO.github.io/TU_REPOSITORIO/
-display_url: https://TU_USUARIO.github.io/TU_REPOSITORIO/
+media_folder: "assets/uploads"
+public_folder: "assets/uploads"
+site_url: https://colesanroque.pages.dev/
+display_url: https://colesanroque.pages.dev/
 locale: es
 
 collections:
   - name: "web"
     label: "Contenido de la web"
     files:
-      - name: "contenido"
-        label: "Noticias, blog, avisos y datos del colegio"
-        file: "data/site.json"
+      - name: "ajustes"
+        label: "Datos generales del colegio"
+        file: "data/ajustes.json"
         format: "json"
         fields:
-          - label: "Ajustes generales"
-            name: "ajustes"
-            widget: "list"
-            summary: "{{fields.clave}}"
-            fields:
-              - {label: "Clave (no cambiar)", name: "clave", widget: "string"}
-              - {label: "Valor", name: "valor", widget: "text", required: false}
+          - {label: "Lema", name: "lema", widget: "string"}
+          - {label: "Subtítulo", name: "subtitulo", widget: "text"}
+          - {label: "Dirección", name: "direccion", widget: "string"}
+          - {label: "Teléfono", name: "telefono", widget: "string"}
+          - {label: "Email", name: "email", widget: "string"}
+          - {label: "Menú del comedor", name: "menu_comedor", widget: "text", required: false}
+          - {label: "Libro del mes", name: "libro_mes", widget: "text", required: false}
+          - {label: "Calendario (texto)", name: "calendario_texto", widget: "text", required: false}
+          - {label: "Calendario de Google (enlace de incrustar)", name: "calendario_google", widget: "string", required: false}
+          - {label: "Buzón de sugerencias (texto)", name: "buzon_texto", widget: "text", required: false}
 
-          - label: "Avisos y plazos"
-            name: "avisos"
+      - name: "avisos"
+        label: "Avisos y plazos"
+        file: "data/avisos.json"
+        format: "json"
+        fields:
+          - label: "Avisos"
+            name: "items"
             widget: "list"
             summary: "{{fields.texto}}"
             fields:
               - {label: "Fecha límite", name: "fecha_limite", widget: "datetime", date_format: "YYYY-MM-DD", time_format: false}
               - {label: "Texto del aviso", name: "texto", widget: "string"}
-              - {label: "Urgente", name: "urgente", widget: "select", options: ["NO", "SI"], default: "NO"}
+              - {label: "Urgente (se pinta en rojo)", name: "urgente", widget: "boolean", default: false}
               - {label: "Enlace (opcional)", name: "enlace", widget: "string", required: false}
 
+      - name: "noticias"
+        label: "Noticias"
+        file: "data/noticias.json"
+        format: "json"
+        fields:
           - label: "Noticias"
-            name: "noticias"
+            name: "items"
             widget: "list"
             summary: "{{fields.titulo}} ({{fields.estado}})"
             fields: &entrada
@@ -48,21 +61,33 @@ collections:
               - {label: "Etiqueta", name: "etiqueta", widget: "select", options: ["Infantil", "Primaria", "Biblioteca", "Programas", "Efemérides", "Familias", "Solidaridad", "Seguridad", "Arte", "Inglés", "Otros"]}
               - {label: "Dónde aparece", name: "estado", widget: "select", options: ["Portada", "Archivo", "Borrador"], default: "Portada"}
               - {label: "Resumen (tarjeta)", name: "resumen", widget: "text"}
-              - {label: "Texto completo (cada línea es un párrafo)", name: "texto_completo", widget: "text", required: false}
-              - {label: "Foto", name: "fotos", widget: "image", required: false}
-              - {label: "Vídeo: subir archivo (MP4, menos de 25 MB)", name: "video", widget: "file", required: false, media_folder: "video", public_folder: "video"}
+              - {label: "Texto completo (cada línea es un párrafo)", name: "texto", widget: "text", required: false}
+              - {label: "Foto principal", name: "imagen", widget: "image", required: false}
+              - {label: "Galería de fotos", name: "galeria", widget: "list", required: false, fields: [{label: "Foto", name: "foto", widget: "image"}]}
+              - {label: "Enlaces de interés", name: "enlaces", widget: "list", required: false, fields: [{label: "Texto", name: "texto", widget: "string"}, {label: "Dirección", name: "url", widget: "string"}]}
+              - {label: "Vídeo: subir archivo (MP4, menos de 25 MB)", name: "video", widget: "file", required: false, media_folder: "assets/video", public_folder: "assets/video"}
               - {label: "Vídeo: o pegar enlace de YouTube o Drive", name: "video_enlace", widget: "string", required: false}
-              - {label: "Emoji (si no hay foto)", name: "emoji", widget: "string", required: false, default: "📰"}
+              - {label: "Emoji (si no hay foto)", name: "emoji", widget: "string", required: false}
               - {label: "Enlace externo (opcional)", name: "enlace", widget: "string", required: false}
 
-          - label: "Entradas del blog"
-            name: "blog"
+      - name: "blog"
+        label: "Entradas del blog"
+        file: "data/blog.json"
+        format: "json"
+        fields:
+          - label: "Entradas"
+            name: "items"
             widget: "list"
             summary: "{{fields.titulo}} ({{fields.estado}})"
             fields: *entrada
 
-          - label: "Qué se ve en la portada"
-            name: "portada"
+      - name: "portada"
+        label: "Qué se ve en la portada"
+        file: "data/portada.json"
+        format: "json"
+        fields:
+          - label: "Configuración de portada"
+            name: "items"
             widget: "list"
             summary: "desde {{fields.desde}}"
             fields:
@@ -70,8 +95,13 @@ collections:
               - {label: "Noticias en portada", name: "noticias", widget: "number", value_type: "int", default: 3}
               - {label: "Entradas de blog en portada", name: "entradas", widget: "number", value_type: "int", default: 3}
 
-          - label: "Equipo docente"
-            name: "docentes"
+      - name: "docentes"
+        label: "Equipo docente"
+        file: "data/docentes.json"
+        format: "json"
+        fields:
+          - label: "Docentes"
+            name: "items"
             widget: "list"
             summary: "{{fields.nombre}}"
             fields:
@@ -85,35 +115,51 @@ collections:
                   - {label: "Etapa", name: "etapa", widget: "select", options: ["Equipo directivo", "Infantil", "Primaria", "Especialistas", "Apoyo"]}
                   - {label: "Cargo", name: "cargo", widget: "string"}
 
-          - label: "Planes y programas"
-            name: "programas"
+      - name: "programas"
+        label: "Planes y programas"
+        file: "data/programas.json"
+        format: "json"
+        fields:
+          - label: "Programas"
+            name: "items"
             widget: "list"
             summary: "{{fields.nombre}}"
             fields:
               - {label: "Nombre", name: "nombre", widget: "string"}
               - {label: "Grupo (bloque donde aparece)", name: "grupo", widget: "string"}
-              - {label: "Emoji", name: "emoji", widget: "string", default: "⭐"}
+              - {label: "Emoji", name: "emoji", widget: "string", required: false}
               - {label: "Resumen corto", name: "resumen", widget: "text"}
               - {label: "Detalle (ventana Saber más)", name: "detalle", widget: "text", required: false}
               - {label: "Coordina", name: "coordina", widget: "string", required: false}
               - {label: "Enlace (opcional)", name: "enlace", widget: "string", required: false}
 
-          - label: "Servicios del centro"
-            name: "servicios"
+      - name: "servicios"
+        label: "Servicios del centro"
+        file: "data/servicios.json"
+        format: "json"
+        fields:
+          - label: "Servicios"
+            name: "items"
             widget: "list"
             summary: "{{fields.nombre}}"
             fields:
               - {label: "Nombre", name: "nombre", widget: "string"}
-              - {label: "Emoji", name: "emoji", widget: "string", default: "⭐"}
+              - {label: "Emoji", name: "emoji", widget: "string", required: false}
               - {label: "Descripción", name: "descripcion", widget: "text"}
 
-          - label: "Fichas de la portada (Recursos)"
-            name: "fichas"
+      - name: "fichas"
+        label: "Fichas de la portada (Recursos)"
+        file: "data/fichas.json"
+        format: "json"
+        fields:
+          - label: "Fichas"
+            name: "items"
             widget: "list"
             summary: "{{fields.titulo}} ({{fields.curso}})"
             fields:
               - {label: "Curso", name: "curso", widget: "string"}
               - {label: "Área", name: "area", widget: "string"}
+              - {label: "Unidad", name: "unidad", widget: "string", required: false}
               - {label: "Título", name: "titulo", widget: "string"}
               - {label: "Enlace", name: "enlace", widget: "string"}
               - {label: "Tipo (Pública o Privada)", name: "tipo", widget: "string", default: "Pública"}

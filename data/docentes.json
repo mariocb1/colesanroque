@@ -1,222 +1,224 @@
-[
-  {
-    "nombre": "Estefanía",
-    "foto": "",
-    "asignaciones": [
-      {
-        "etapa": "Equipo directivo",
-        "cargo": "Directora"
-      },
-      {
-        "etapa": "Especialistas",
-        "cargo": "Ciencias"
-      }
-    ]
-  },
-  {
-    "nombre": "Raquel",
-    "foto": "",
-    "asignaciones": [
-      {
-        "etapa": "Equipo directivo",
-        "cargo": "Jefa de estudios"
-      },
-      {
-        "etapa": "Especialistas",
-        "cargo": "Música"
-      }
-    ]
-  },
-  {
-    "nombre": "Alejandra",
-    "foto": "",
-    "asignaciones": [
-      {
-        "etapa": "Equipo directivo",
-        "cargo": "Secretaria"
-      },
-      {
-        "etapa": "Primaria",
-        "cargo": "Tutora de 1º"
-      }
-    ]
-  },
-  {
-    "nombre": "Eva",
-    "foto": "",
-    "asignaciones": [
-      {
-        "etapa": "Infantil",
-        "cargo": "Tutora de 3 años"
-      }
-    ]
-  },
-  {
-    "nombre": "Juani",
-    "foto": "",
-    "asignaciones": [
-      {
-        "etapa": "Infantil",
-        "cargo": "Tutora de 4 años"
-      }
-    ]
-  },
-  {
-    "nombre": "Maribel",
-    "foto": "",
-    "asignaciones": [
-      {
-        "etapa": "Infantil",
-        "cargo": "Tutora de 5 años"
-      }
-    ]
-  },
-  {
-    "nombre": "Inmaculada",
-    "foto": "",
-    "asignaciones": [
-      {
-        "etapa": "Primaria",
-        "cargo": "Tutora de 2º"
-      }
-    ]
-  },
-  {
-    "nombre": "Paloma",
-    "foto": "",
-    "asignaciones": [
-      {
-        "etapa": "Primaria",
-        "cargo": "Tutora de 3º"
-      },
-      {
-        "etapa": "Especialistas",
-        "cargo": "Francés"
-      }
-    ]
-  },
-  {
-    "nombre": "Ana",
-    "foto": "",
-    "asignaciones": [
-      {
-        "etapa": "Primaria",
-        "cargo": "Tutora de 4º"
-      },
-      {
-        "etapa": "Especialistas",
-        "cargo": "Ciencias"
-      }
-    ]
-  },
-  {
-    "nombre": "Asen",
-    "foto": "",
-    "asignaciones": [
-      {
-        "etapa": "Primaria",
-        "cargo": "Tutora de 5º"
-      },
-      {
-        "etapa": "Especialistas",
-        "cargo": "Ciencias"
-      }
-    ]
-  },
-  {
-    "nombre": "Mapi",
-    "foto": "",
-    "asignaciones": [
-      {
-        "etapa": "Primaria",
-        "cargo": "Tutora de 6º"
-      },
-      {
-        "etapa": "Especialistas",
-        "cargo": "Inglés"
-      },
-      {
-        "etapa": "Infantil",
-        "cargo": "Inglés"
-      }
-    ]
-  },
-  {
-    "nombre": "Beatriz",
-    "foto": "",
-    "asignaciones": [
-      {
-        "etapa": "Especialistas",
-        "cargo": "Educación Física"
-      }
-    ]
-  },
-  {
-    "nombre": "María",
-    "foto": "",
-    "asignaciones": [
-      {
-        "etapa": "Especialistas",
-        "cargo": "Religión"
-      },
-      {
-        "etapa": "Infantil",
-        "cargo": "Religión"
-      }
-    ]
-  },
-  {
-    "nombre": "Mario",
-    "foto": "",
-    "asignaciones": [
-      {
-        "etapa": "Especialistas",
-        "cargo": "Inglés"
-      },
-      {
-        "etapa": "Infantil",
-        "cargo": "Inglés"
-      }
-    ]
-  },
-  {
-    "nombre": "Fátima",
-    "foto": "",
-    "asignaciones": [
-      {
-        "etapa": "Apoyo",
-        "cargo": "Pedagogía terapéutica (PT)"
-      }
-    ]
-  },
-  {
-    "nombre": "Laura",
-    "foto": "",
-    "asignaciones": [
-      {
-        "etapa": "Apoyo",
-        "cargo": "PT"
-      }
-    ]
-  },
-  {
-    "nombre": "Mónica",
-    "foto": "",
-    "asignaciones": [
-      {
-        "etapa": "Apoyo",
-        "cargo": "Audición y Lenguaje (AL)"
-      }
-    ]
-  },
-  {
-    "nombre": "Irma",
-    "foto": "",
-    "asignaciones": [
-      {
-        "etapa": "Apoyo",
-        "cargo": "Orientadora"
-      }
-    ]
-  }
-]
+{
+  "items": [
+    {
+      "nombre": "Estefanía",
+      "foto": "assets/docentes/estefania.svg",
+      "asignaciones": [
+        {
+          "etapa": "Equipo directivo",
+          "cargo": "Directora"
+        },
+        {
+          "etapa": "Especialistas",
+          "cargo": "Ciencias"
+        }
+      ]
+    },
+    {
+      "nombre": "Raquel",
+      "foto": "assets/docentes/raquel.svg",
+      "asignaciones": [
+        {
+          "etapa": "Equipo directivo",
+          "cargo": "Jefa de estudios"
+        },
+        {
+          "etapa": "Especialistas",
+          "cargo": "Música"
+        }
+      ]
+    },
+    {
+      "nombre": "Alejandra",
+      "foto": "assets/docentes/alejandra.svg",
+      "asignaciones": [
+        {
+          "etapa": "Equipo directivo",
+          "cargo": "Secretaria"
+        },
+        {
+          "etapa": "Primaria",
+          "cargo": "Tutora de 1º"
+        }
+      ]
+    },
+    {
+      "nombre": "Eva",
+      "foto": "assets/docentes/eva.svg",
+      "asignaciones": [
+        {
+          "etapa": "Infantil",
+          "cargo": "Tutora de 3 años"
+        }
+      ]
+    },
+    {
+      "nombre": "Juani",
+      "foto": "assets/docentes/juani.svg",
+      "asignaciones": [
+        {
+          "etapa": "Infantil",
+          "cargo": "Tutora de 4 años"
+        }
+      ]
+    },
+    {
+      "nombre": "Maribel",
+      "foto": "assets/docentes/maribel.svg",
+      "asignaciones": [
+        {
+          "etapa": "Infantil",
+          "cargo": "Tutora de 5 años"
+        }
+      ]
+    },
+    {
+      "nombre": "Inmaculada",
+      "foto": "assets/docentes/inmaculada.svg",
+      "asignaciones": [
+        {
+          "etapa": "Primaria",
+          "cargo": "Tutora de 2º"
+        }
+      ]
+    },
+    {
+      "nombre": "Paloma",
+      "foto": "assets/docentes/paloma.svg",
+      "asignaciones": [
+        {
+          "etapa": "Primaria",
+          "cargo": "Tutora de 3º"
+        },
+        {
+          "etapa": "Especialistas",
+          "cargo": "Francés"
+        }
+      ]
+    },
+    {
+      "nombre": "Ana",
+      "foto": "assets/docentes/ana.svg",
+      "asignaciones": [
+        {
+          "etapa": "Primaria",
+          "cargo": "Tutora de 4º"
+        },
+        {
+          "etapa": "Especialistas",
+          "cargo": "Ciencias"
+        }
+      ]
+    },
+    {
+      "nombre": "Asen",
+      "foto": "assets/docentes/asen.svg",
+      "asignaciones": [
+        {
+          "etapa": "Primaria",
+          "cargo": "Tutora de 5º"
+        },
+        {
+          "etapa": "Especialistas",
+          "cargo": "Ciencias"
+        }
+      ]
+    },
+    {
+      "nombre": "Mapi",
+      "foto": "",
+      "asignaciones": [
+        {
+          "etapa": "Primaria",
+          "cargo": "Tutora de 6º"
+        },
+        {
+          "etapa": "Especialistas",
+          "cargo": "Inglés"
+        },
+        {
+          "etapa": "Infantil",
+          "cargo": "Inglés"
+        }
+      ]
+    },
+    {
+      "nombre": "Beatriz",
+      "foto": "assets/docentes/beatriz.svg",
+      "asignaciones": [
+        {
+          "etapa": "Especialistas",
+          "cargo": "Educación Física"
+        }
+      ]
+    },
+    {
+      "nombre": "María",
+      "foto": "assets/docentes/maria.svg",
+      "asignaciones": [
+        {
+          "etapa": "Especialistas",
+          "cargo": "Religión"
+        },
+        {
+          "etapa": "Infantil",
+          "cargo": "Religión"
+        }
+      ]
+    },
+    {
+      "nombre": "Mario",
+      "foto": "assets/docentes/mario.svg",
+      "asignaciones": [
+        {
+          "etapa": "Especialistas",
+          "cargo": "Inglés"
+        },
+        {
+          "etapa": "Infantil",
+          "cargo": "Inglés"
+        }
+      ]
+    },
+    {
+      "nombre": "Fátima",
+      "foto": "assets/docentes/fatima.svg",
+      "asignaciones": [
+        {
+          "etapa": "Apoyo",
+          "cargo": "Pedagogía terapéutica (PT)"
+        }
+      ]
+    },
+    {
+      "nombre": "Laura",
+      "foto": "assets/docentes/laura.svg",
+      "asignaciones": [
+        {
+          "etapa": "Apoyo",
+          "cargo": "PT"
+        }
+      ]
+    },
+    {
+      "nombre": "Mónica",
+      "foto": "assets/docentes/monica.svg",
+      "asignaciones": [
+        {
+          "etapa": "Apoyo",
+          "cargo": "Audición y Lenguaje (AL)"
+        }
+      ]
+    },
+    {
+      "nombre": "Irma",
+      "foto": "assets/docentes/inma.svg",
+      "asignaciones": [
+        {
+          "etapa": "Apoyo",
+          "cargo": "Orientadora"
+        }
+      ]
+    }
+  ]
+}
