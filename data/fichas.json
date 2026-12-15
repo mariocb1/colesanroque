@@ -1,6 +1,21 @@
 {
   "items": [
     {
+      "curso": "2º",
+      "area": "Inglés",
+      "unidad": "Unit 2",
+      "titulo": "3.- Review + he/she",
+      "enlace": "/assets/fichas/ficha-ingles-3-todo-he-she.html"
+    },
+    {
+      "curso": "2º",
+      "area": "Inglés",
+      "unidad": "Unit 2",
+      "nombre_tema": "",
+      "titulo": "2.- Wearing + new clothes",
+      "enlace": "/assets/fichas/ficha-ingles-2-vocabulario-wearing.html"
+    },
+    {
       "curso": "1º",
       "area": "Inglés",
       "unidad": "General",
