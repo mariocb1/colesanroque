@@ -1,6 +1,13 @@
 {
   "items": [
     {
+      "curso": "2º",
+      "area": "Inglés",
+      "unidad": "Unidad 2",
+      "titulo": "Ropa",
+      "enlace": "/assets/fichas/ficha-ingles-1-vocabulario-have-got.html"
+    },
+    {
       "curso": "4º",
       "area": "Música",
       "unidad": "Tema 1",
