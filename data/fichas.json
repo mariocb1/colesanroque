@@ -289,14 +289,6 @@
     {
       "curso": "1º",
       "area": "Inglés",
-      "unidad": "Tema 2",
-      "titulo": "Comida, cuerpo y ropa",
-      "enlace": "assets/fichas/1o-ingles-tema-2.html",
-      "tipo": "Interactiva"
-    },
-    {
-      "curso": "1º",
-      "area": "Inglés",
       "unidad": "Tema 3",
       "titulo": "Tiempo, rutinas y lugares",
       "enlace": "assets/fichas/1o-ingles-tema-3.html",
@@ -377,25 +369,9 @@
     {
       "curso": "2º",
       "area": "Inglés",
-      "unidad": "Tema 1",
-      "titulo": "Colores y animales en inglés",
-      "enlace": "assets/fichas/2o-ingles-tema-1.html",
-      "tipo": "Interactiva"
-    },
-    {
-      "curso": "2º",
-      "area": "Inglés",
       "unidad": "Tema 2",
       "titulo": "Comida, cuerpo y ropa",
       "enlace": "assets/fichas/2o-ingles-tema-2.html",
-      "tipo": "Interactiva"
-    },
-    {
-      "curso": "2º",
-      "area": "Inglés",
-      "unidad": "Tema 3",
-      "titulo": "Tiempo, rutinas y lugares",
-      "enlace": "assets/fichas/2o-ingles-tema-3.html",
       "tipo": "Interactiva"
     },
     {
