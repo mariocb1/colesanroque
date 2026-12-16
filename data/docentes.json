@@ -2,7 +2,7 @@
   "items": [
     {
       "nombre": "Estefanía",
-      "foto": "assets/docentes/estefania.svg",
+      "foto": "/assets/uploads/84623.jpg",
       "funciones": [
         {
           "etapa": "Equipo directivo",
@@ -193,8 +193,8 @@
       ]
     },
     {
-      "nombre": "Beatriz",
-      "foto": "assets/docentes/beatriz.svg",
+      "nombre": "Bea",
+      "foto": "/assets/uploads/84622.jpg",
       "funciones": [
         {
           "etapa": "Especialistas",
