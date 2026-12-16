@@ -293,7 +293,7 @@ const dp=e=>$("#doc").innerHTML=DOC.filter(d=>funcionesDe(d).some(f=>e=="Persona
   .sort((x,y)=>(x.k.grupo-y.k.grupo)||(x.k.num-y.k.num)||x.k.txt.localeCompare(y.k.txt,"es")||x.k.nom.localeCompare(y.k.nom,"es"))
   .map(({d})=>{
     const fs=funcionesDe(d).filter(f=>e=="Personal del centro"||f.etapa==e);
-    return `<div class="card doc">${d.foto?`<img class="foto" src="${H(d.foto)}" alt="">`:`<i>${H(d.nombre[0])}</i>`}<b>${H(d.nombre)}</b>${fs.map(f=>`<br>${H(f.texto)}`).join("")}</div>`}).join("");
+    return `<div class="card doc">${d.foto?`<img class="foto" src="${H(d.foto)}" alt="">`:`<i>${H(d.nombre[0])}</i>`}<b>${H(d.nombre)}</b>${[...new Set(fs.map(f=>f.texto))].map(t=>`<br>${H(t)}`).join("")}</div>`}).join("");
 
 chips($("#etapas"),["Personal del centro","Equipo directivo","Infantil","Primaria","Especialistas","Apoyo","Servicios"],dp);
   const FI=L(D.fichas), ORDEN_C=["3 años","4 años","5 años","1º","2º","3º","4º","5º","6º"], cu=[...new Set(FI.flatMap(f=>[].concat(f.curso)))].sort((a,b)=>ORDEN_C.indexOf(a)-ORDEN_C.indexOf(b));
