@@ -2,7 +2,7 @@
   "items": [
     {
       "nombre": "Estefanía",
-      "foto": "/assets/uploads/84623.jpg",
+      "foto": "assets/docentes/estefania.svg",
       "funciones": [
         {
           "etapa": "Equipo directivo",
@@ -24,11 +24,6 @@
           "etapa": "Equipo directivo",
           "tipo": "Cargo",
           "texto": "Jefa de estudios"
-        },
-        {
-          "etapa": "Equipo directivo",
-          "tipo": "Especialidad",
-          "texto": "Música"
         }
       ]
     },
@@ -61,6 +56,11 @@
           "etapa": "Infantil",
           "tipo": "Tutoría",
           "texto": "Tutora de 4 años"
+        },
+        {
+          "etapa": "Servicios",
+          "tipo": "Especialidad",
+          "texto": "Limpieza"
         }
       ]
     },
@@ -194,7 +194,7 @@
     },
     {
       "nombre": "Beatriz",
-      "foto": "/assets/uploads/84622.jpg",
+      "foto": "assets/docentes/beatriz.svg",
       "funciones": [
         {
           "etapa": "Especialistas",
@@ -255,6 +255,28 @@
           "etapa": "Apoyo",
           "tipo": "Especialidad",
           "texto": "Orientadora"
+        }
+      ]
+    },
+    {
+      "nombre": "Gema",
+      "foto": "",
+      "funciones": [
+        {
+          "etapa": "Servicios",
+          "tipo": "Especialidad",
+          "texto": "Limpieza"
+        }
+      ]
+    },
+    {
+      "nombre": "Encarni",
+      "foto": "",
+      "funciones": [
+        {
+          "etapa": "Servicios",
+          "tipo": "Especialidad",
+          "texto": "Administrativa"
         }
       ]
     }
