@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "nombre": "Juani",
+      "funciones": [
+        {
+          "etapa": "Servicios",
+          "tipo": "Especialidad",
+          "texto": "Limpieza"
+        }
+      ]
+    },
+    {
       "nombre": "Estefanía",
       "foto": "/assets/uploads/84623.jpg",
       "funciones": [
