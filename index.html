@@ -256,8 +256,11 @@ cargar().then(()=>{
   $("#serv").innerHTML=L(D.servicios).map(s=>`<div class="card"><b style="font-size:1.6rem">${H(s.emoji)}</b><h3>${H(s.nombre)}</h3>${H(s.descripcion)}</div>`).join("");
 
   const DOC=L(D.docentes);
-  const dp=e=>$("#doc").innerHTML=DOC.filter(d=>e=="Todo el equipo"||d.etapa==e).map(d=>`<div class="card doc">${d.foto?`<img class="foto" src="${H(d.foto)}" alt="">`:`<i>${H(d.nombre[0])}</i>`}<b>${H(d.nombre)}</b><br>${H(d.cargo).replace(/\n/g,"<br>")}</div>`).join("");
-  chips($("#etapas"),["Todo el equipo",...new Set(DOC.map(d=>d.etapa))],dp);
+  const etapasDe=d=>[].concat(d.etapa).flatMap(x=>String(x||"").split(",")).map(s=>s.trim()).filter(Boolean);
+const ORDEN_E=["Equipo directivo","Infantil","Primaria","Especialistas","Apoyo"];
+const rango=d=>Math.min(...etapasDe(d).map(x=>ORDEN_E.indexOf(x)).filter(i=>i>=0).concat([99]));
+const dp=e=>$("#doc").innerHTML=DOC.filter(d=>e=="Todo el equipo"||etapasDe(d).includes(e)).sort((a,b)=>rango(a)-rango(b)).map(d=>`<div class="card doc">${d.foto?`<img class="foto" src="${H(d.foto)}" alt="">`:`<i>${H(d.nombre[0])}</i>`}<b>${H(d.nombre)}</b><br>${H(d.cargo).replace(/\n/g,"<br>")}</div>`).join("");
+  chips($("#etapas"),["Todo el equipo","Equipo directivo","Infantil","Primaria","Especialistas","Apoyo"],dp);
 
   const FI=L(D.fichas), ORDEN_C=["3 años","4 años","5 años","1º","2º","3º","4º","5º","6º"], cu=[...new Set(FI.flatMap(f=>[].concat(f.curso)))].sort((a,b)=>ORDEN_C.indexOf(a)-ORDEN_C.indexOf(b));
   const pintaCurso=c=>{
