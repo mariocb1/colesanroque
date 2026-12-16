@@ -71,6 +71,7 @@ details.unidad{cursor:default}details.unidad summary{cursor:pointer;list-style:n
 .video.fb iframe{aspect-ratio:auto;height:620px;max-width:560px;margin:0 auto;display:block}
 .ver-fb{text-align:center;margin:8px 0}.ver-fb a{color:var(--morado);font-weight:700}
 footer a{color:#fff;text-decoration:underline}.pie-info a,.side a{color:var(--morado);font-weight:700}
+.fbbtn{text-align:center;margin:16px 0}.btn-fb{display:inline-block;background:#1877f2;color:#fff!important;padding:14px 22px;border-radius:14px;font-weight:700;text-decoration:none;font-size:1.05rem}.btn-fb:hover{filter:brightness(1.08)}
 </style></head><body>
 <header><div class="wrap"><a class="marca" href="#inicio"><img src="assets/soy-de-san-roque.png" alt="Logo del CEIP San Roque"><b>CEIP San Roque</b></a>
 <nav aria-label="Principal"><a href="#inicio">Inicio</a><a href="#novedades">Novedades</a><a href="#blog">Blog</a><a href="#programas">Programas</a><a href="#servicios">Servicios</a><a href="#docentes">Docentes</a><a href="#recursos">Recursos</a><a href="#familias">Familias</a></nav></div></header>
@@ -159,28 +160,23 @@ function embedHtml(entrada){
   let u=(entrada||'').trim();
   if(!u) return '';
   const m=u.match(/src="([^"]+)"/); if(m) u=m[1].replace(/&amp;/g,'&');
-  let original=u, src='', fb=false;
-  if(/facebook\.com\/plugins\//.test(u)){
-    try{original=new URL(u).searchParams.get('href')||u}catch(e){}
-    fb=true; src=u;
-  } else {
-    const yt=u.match(/(?:youtube\.com\/watch\?v=|youtu\.be\/|youtube\.com\/embed\/)([\w-]{6,})/);
-    const vm=u.match(/vimeo\.com\/(?:video\/)?(\d+)/);
-    if(yt) src='https://www.youtube-nocookie.com/embed/'+yt[1];
-    else if(vm) src='https://player.vimeo.com/video/'+vm[1];
-    else if(/facebook\.com|fb\.watch/.test(u)){
-      fb=true;
-      const esVideo=/\/(video|videos|reel|watch)\b|fb\.watch/.test(u);
-      src=esVideo?'https://www.facebook.com/plugins/video.php?href='+encodeURIComponent(u)+'&show_text=false&width=560'
-                  :'https://www.facebook.com/plugins/post.php?href='+encodeURIComponent(u)+'&show_text=true&width=500';
-    }
+  // Facebook: se muestra un botón que abre la publicación (Facebook no permite incrustar muchos vídeos)
+  if(/facebook\.com|fb\.watch/.test(u)){
+    let original=u;
+    try{ if(/facebook\.com\/plugins\//.test(u)) original=new URL(u).searchParams.get('href')||u; }catch(e){}
+    return `<div class="video fbbtn"><a class="btn-fb" href="${H(original)}" target="_blank" rel="noopener">▶ Ver el vídeo en Facebook</a></div>`;
   }
+  // YouTube y Vimeo: marco incrustado
+  let src='';
+  const yt=u.match(/(?:youtube\.com\/watch\?v=|youtu\.be\/|youtube\.com\/embed\/)([\w-]{6,})/);
+  const vm=u.match(/vimeo\.com\/(?:video\/)?(\d+)/);
+  if(yt) src='https://www.youtube-nocookie.com/embed/'+yt[1];
+  else if(vm) src='https://player.vimeo.com/video/'+vm[1];
   if(!src) return '';
-  const enlace=fb?`<p class="ver-fb"><a href="${H(original)}" target="_blank" rel="noopener">Ver en Facebook ↗</a></p>`:'';
-  return `<div class="video${fb?' fb':''}"><iframe src="${H(src)}" title="Contenido insertado" allowfullscreen allow="autoplay; clipboard-write; encrypted-media; picture-in-picture; web-share" loading="lazy" scrolling="no" style="border:none;overflow:hidden"></iframe>${enlace}</div>`;
+  return `<div class="video"><iframe src="${H(src)}" title="Contenido insertado" allowfullscreen allow="autoplay; clipboard-write; encrypted-media; picture-in-picture; web-share" loading="lazy" scrolling="no" style="border:none;overflow:hidden"></iframe></div>`;
 }
 function videoHtml(n){
-  const lista=[].concat(n.insertar||[]).map(x=>x&&x.codigo).concat([n.video_url]).filter(Boolean);
+  const lista=[...new Set([].concat(n.insertar||[]).map(x=>x&&x.codigo).concat([n.video_url]).filter(Boolean))];
   const local=n.video_archivo?`<div class="video"><video controls preload="metadata" src="${H(n.video_archivo)}"></video></div>`:'';
   return local+lista.map(embedHtml).join('');
 }
@@ -283,12 +279,21 @@ const ORDEN_T={"Cargo":0,"Tutoría":1,"Especialidad":2};
 const funcionesDe=d=>(d.funciones||[]).slice().sort((x,y)=>(ORDEN_T[x.tipo]??9)-(ORDEN_T[y.tipo]??9)||(ORDEN_E.indexOf(x.etapa)-ORDEN_E.indexOf(y.etapa)));
 const rangoDoc=d=>Math.min(...funcionesDe(d).map(f=>ORDEN_E.indexOf(f.etapa)).filter(i=>i>=0).concat([99]));
 const numDoc=(d,e)=>{const f=funcionesDe(d).find(x=>e=="Personal del centro"||x.etapa==e);const m=f&&(f.texto||"").match(/\d+/);return m?parseInt(m[0]):999};
+const sinTildes=s=>String(s||'').toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g,'');
+const claveDoc=(d,e)=>{
+  const fs=funcionesDe(d);
+  const grupo=e==="Personal del centro"?rangoDoc(d):0;
+  const f=e==="Personal del centro"?(fs.find(x=>ORDEN_E.indexOf(x.etapa)===grupo)||fs[0]):fs.find(x=>x.etapa===e);
+  const t=(f&&f.texto)||'';
+  const m=t.match(/\d+/);
+  return {grupo,num:m?parseInt(m[0]):999,txt:sinTildes(t),nom:d.nombre};
+};
 const dp=e=>$("#doc").innerHTML=DOC.filter(d=>funcionesDe(d).some(f=>e=="Personal del centro"||f.etapa==e))
-  .sort((x,y)=>(e=="Personal del centro"?rangoDoc(x)-rangoDoc(y):0)||numDoc(x,e)-numDoc(y,e)||x.nombre.localeCompare(y.nombre,"es"))
-  .map(d=>{
+  .map(d=>({d,k:claveDoc(d,e)}))
+  .sort((x,y)=>(x.k.grupo-y.k.grupo)||(x.k.num-y.k.num)||x.k.txt.localeCompare(y.k.txt,"es")||x.k.nom.localeCompare(y.k.nom,"es"))
+  .map(({d})=>{
     const fs=funcionesDe(d).filter(f=>e=="Personal del centro"||f.etapa==e);
     return `<div class="card doc">${d.foto?`<img class="foto" src="${H(d.foto)}" alt="">`:`<i>${H(d.nombre[0])}</i>`}<b>${H(d.nombre)}</b>${fs.map(f=>`<br>${H(f.texto)}`).join("")}</div>`}).join("");
-chips($("#etapas"),["Personal del centro","Equipo directivo","Infantil","Primaria","Especialistas","Apoyo","Servicios"],dp);
 
   const FI=L(D.fichas), ORDEN_C=["3 años","4 años","5 años","1º","2º","3º","4º","5º","6º"], cu=[...new Set(FI.flatMap(f=>[].concat(f.curso)))].sort((a,b)=>ORDEN_C.indexOf(a)-ORDEN_C.indexOf(b));
   const pintaCurso=c=>{
