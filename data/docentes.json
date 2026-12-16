@@ -2,158 +2,261 @@
   "items": [
     {
       "nombre": "Estefanía",
-      "cargo": "Directora\nScience",
-      "etapa": [
-        "Equipo directivo",
-        "Especialistas"
-      ],
-      "foto": "assets/docentes/estefania.svg"
+      "foto": "assets/docentes/estefania.svg",
+      "funciones": [
+        {
+          "etapa": "Equipo directivo",
+          "tipo": "Cargo",
+          "texto": "Directora"
+        },
+        {
+          "etapa": "Especialistas",
+          "tipo": "Especialidad",
+          "texto": "Science"
+        }
+      ]
     },
     {
       "nombre": "Raquel",
-      "cargo": "Música y Jefa de estudios",
-      "etapa": [
-        "Equipo directivo"
-      ],
-      "foto": "assets/docentes/raquel.svg"
+      "foto": "assets/docentes/raquel.svg",
+      "funciones": [
+        {
+          "etapa": "Equipo directivo",
+          "tipo": "Cargo",
+          "texto": "Jefa de estudios"
+        },
+        {
+          "etapa": "Equipo directivo",
+          "tipo": "Especialidad",
+          "texto": "Música"
+        }
+      ]
     },
     {
       "nombre": "Alejandra",
-      "cargo": "Secretaria\nTutora de 1º\nScience",
-      "etapa": [
-        "Equipo directivo",
-        "Primaria",
-        "Especialistas"
-      ],
-      "foto": "assets/docentes/alejandra.svg"
+      "foto": "assets/docentes/alejandra.svg",
+      "funciones": [
+        {
+          "etapa": "Equipo directivo",
+          "tipo": "Cargo",
+          "texto": "Secretaria"
+        },
+        {
+          "etapa": "Primaria",
+          "tipo": "Tutoría",
+          "texto": "Tutora de 1º"
+        },
+        {
+          "etapa": "Especialistas",
+          "tipo": "Especialidad",
+          "texto": "Science"
+        }
+      ]
     },
     {
       "nombre": "Juani",
-      "cargo": "Tutora de 4 años",
-      "etapa": [
-        "Infantil"
-      ],
-      "foto": "assets/docentes/juani.svg"
+      "foto": "assets/docentes/juani.svg",
+      "funciones": [
+        {
+          "etapa": "Infantil",
+          "tipo": "Tutoría",
+          "texto": "Tutora de 4 años"
+        }
+      ]
     },
     {
       "nombre": "Maribel",
-      "cargo": "Tutora de 5 años",
-      "etapa": [
-        "Infantil"
-      ],
-      "foto": "assets/docentes/maribel.svg"
+      "foto": "assets/docentes/maribel.svg",
+      "funciones": [
+        {
+          "etapa": "Infantil",
+          "tipo": "Tutoría",
+          "texto": "Tutora de 5 años"
+        }
+      ]
     },
     {
       "nombre": "Eva",
-      "cargo": "Tutora de 3 años",
-      "etapa": [
-        "Infantil"
-      ],
-      "foto": "assets/docentes/eva.svg"
+      "foto": "assets/docentes/eva.svg",
+      "funciones": [
+        {
+          "etapa": "Infantil",
+          "tipo": "Tutoría",
+          "texto": "Tutora de 3 años"
+        }
+      ]
     },
     {
       "nombre": "Inma B.",
-      "cargo": "Psicomotricidad (Infantil)\nTutora de 2º (Primaria)",
-      "etapa": [
-        "Infantil",
-        "Primaria",
-        "Especialistas"
-      ],
-      "foto": "assets/docentes/inmaculada.svg"
+      "foto": "assets/docentes/inmaculada.svg",
+      "funciones": [
+        {
+          "etapa": "Infantil",
+          "tipo": "Especialidad",
+          "texto": "Psicomotricidad"
+        },
+        {
+          "etapa": "Primaria",
+          "tipo": "Tutoría",
+          "texto": "Tutora de 2º"
+        },
+        {
+          "etapa": "Especialistas",
+          "tipo": "Especialidad",
+          "texto": "Psicomotricidad"
+        }
+      ]
     },
     {
       "nombre": "Mapi",
-      "cargo": "Inglés\nTutora de 6º",
-      "etapa": [
-        "Infantil",
-        "Primaria",
-        "Especialistas"
-      ],
-      "foto": ""
+      "foto": "",
+      "funciones": [
+        {
+          "etapa": "Infantil",
+          "tipo": "Especialidad",
+          "texto": "Inglés"
+        },
+        {
+          "etapa": "Primaria",
+          "tipo": "Tutoría",
+          "texto": "Tutora de 6º"
+        },
+        {
+          "etapa": "Especialistas",
+          "tipo": "Especialidad",
+          "texto": "Inglés"
+        }
+      ]
     },
     {
       "nombre": "Mario",
-      "cargo": "Inglés",
-      "etapa": [
-        "Infantil",
-        "Especialistas"
-      ],
-      "foto": "assets/docentes/mario.svg"
+      "foto": "assets/docentes/mario.svg",
+      "funciones": [
+        {
+          "etapa": "Infantil",
+          "tipo": "Especialidad",
+          "texto": "Inglés"
+        },
+        {
+          "etapa": "Especialistas",
+          "tipo": "Especialidad",
+          "texto": "Inglés"
+        }
+      ]
     },
     {
       "nombre": "Paloma",
-      "cargo": "Tutora de 3º\nFrancés",
-      "etapa": [
-        "Primaria",
-        "Especialistas"
-      ],
-      "foto": "assets/docentes/paloma.svg"
+      "foto": "assets/docentes/paloma.svg",
+      "funciones": [
+        {
+          "etapa": "Primaria",
+          "tipo": "Tutoría",
+          "texto": "Tutora de 3º"
+        },
+        {
+          "etapa": "Especialistas",
+          "tipo": "Especialidad",
+          "texto": "Francés"
+        }
+      ]
     },
     {
       "nombre": "Ana",
-      "cargo": "Tutoría de 4º\nScience",
-      "etapa": [
-        "Primaria",
-        "Especialistas"
-      ],
-      "foto": "assets/docentes/ana.svg"
+      "foto": "assets/docentes/ana.svg",
+      "funciones": [
+        {
+          "etapa": "Primaria",
+          "tipo": "Tutoría",
+          "texto": "Tutoría de 4º"
+        },
+        {
+          "etapa": "Especialistas",
+          "tipo": "Especialidad",
+          "texto": "Science"
+        }
+      ]
     },
     {
       "nombre": "Ase",
-      "cargo": "Tutoría de 5º\nScience",
-      "etapa": [
-        "Primaria",
-        "Especialistas"
-      ],
-      "foto": "assets/docentes/asen.svg"
+      "foto": "assets/docentes/asen.svg",
+      "funciones": [
+        {
+          "etapa": "Primaria",
+          "tipo": "Tutoría",
+          "texto": "Tutoría de 5º"
+        },
+        {
+          "etapa": "Especialistas",
+          "tipo": "Especialidad",
+          "texto": "Science"
+        }
+      ]
     },
     {
       "nombre": "Beatriz",
-      "cargo": "Educación Física",
-      "etapa": [
-        "Especialistas"
-      ],
-      "foto": "assets/docentes/beatriz.svg"
+      "foto": "assets/docentes/beatriz.svg",
+      "funciones": [
+        {
+          "etapa": "Especialistas",
+          "tipo": "Especialidad",
+          "texto": "Educación Física"
+        }
+      ]
     },
     {
       "nombre": "María",
-      "cargo": "Religión",
-      "etapa": [
-        "Especialistas"
-      ],
-      "foto": "assets/docentes/maria.svg"
+      "foto": "assets/docentes/maria.svg",
+      "funciones": [
+        {
+          "etapa": "Especialistas",
+          "tipo": "Especialidad",
+          "texto": "Religión"
+        }
+      ]
     },
     {
       "nombre": "Fátima",
-      "cargo": "Pedagogía Terapéutica (PT)",
-      "etapa": [
-        "Apoyo"
-      ],
-      "foto": "assets/docentes/fatima.svg"
+      "foto": "assets/docentes/fatima.svg",
+      "funciones": [
+        {
+          "etapa": "Apoyo",
+          "tipo": "Especialidad",
+          "texto": "Pedagogía Terapéutica (PT)"
+        }
+      ]
     },
     {
       "nombre": "Laura",
-      "cargo": "PTIS",
-      "etapa": [
-        "Apoyo"
-      ],
-      "foto": "assets/docentes/laura.svg"
+      "foto": "assets/docentes/laura.svg",
+      "funciones": [
+        {
+          "etapa": "Apoyo",
+          "tipo": "Especialidad",
+          "texto": "PTIS"
+        }
+      ]
     },
     {
       "nombre": "Mónica",
-      "cargo": "Audición y Lenguaje (AL)",
-      "etapa": [
-        "Apoyo"
-      ],
-      "foto": "assets/docentes/monica.svg"
+      "foto": "assets/docentes/monica.svg",
+      "funciones": [
+        {
+          "etapa": "Apoyo",
+          "tipo": "Especialidad",
+          "texto": "Audición y Lenguaje (AL)"
+        }
+      ]
     },
     {
       "nombre": "Inma G.",
-      "cargo": "Orientadora",
-      "etapa": [
-        "Apoyo"
-      ],
-      "foto": "assets/docentes/inma.svg"
+      "foto": "assets/docentes/inma.svg",
+      "funciones": [
+        {
+          "etapa": "Apoyo",
+          "tipo": "Especialidad",
+          "texto": "Orientadora"
+        }
+      ]
     }
   ]
 }
