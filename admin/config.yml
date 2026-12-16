@@ -81,7 +81,19 @@ collections:
               - {label: "Emoji (si no hay foto)", name: emoji, widget: string, required: false}
               - {label: "Foto (opcional)", name: imagen, widget: image, required: false}
               - {label: "Texto completo (separa párrafos con una línea en blanco)", name: texto, widget: text, required: false}
-              - {label: "Vídeo: enlace o código de YouTube, Vimeo o Facebook (opcional)", name: video_url, widget: string, required: false}
+              - label: "Vídeo subido desde el ordenador (opcional, máximo 25 MB)"
+                name: video_archivo
+                widget: file
+                media_folder: ../assets/videos
+                public_folder: /assets/videos
+                required: false
+              - label: "Contenidos insertados: vídeos o publicaciones (YouTube, Vimeo, Facebook)"
+                name: insertar
+                widget: list
+                required: false
+                summary: "{{fields.codigo}}"
+                fields:
+                  - {label: "Enlace o código iframe", name: codigo, widget: text}
               - label: "Galería de fotos (opcional)"
                 name: galeria
                 widget: list
@@ -119,7 +131,19 @@ collections:
               - {label: "Título", name: titulo, widget: string}
               - {label: "Resumen (para la tarjeta)", name: resumen, widget: text, required: false}
               - {label: "Texto completo (separa párrafos con una línea en blanco)", name: texto, widget: text}
-              - {label: "Vídeo: enlace o código de YouTube, Vimeo o Facebook (opcional)", name: video_url, widget: string, required: false}
+              - label: "Vídeo subido desde el ordenador (opcional, máximo 25 MB)"
+                name: video_archivo
+                widget: file
+                media_folder: ../assets/videos
+                public_folder: /assets/videos
+                required: false
+              - label: "Contenidos insertados: vídeos o publicaciones (YouTube, Vimeo, Facebook)"
+                name: insertar
+                widget: list
+                required: false
+                summary: "{{fields.codigo}}"
+                fields:
+                  - {label: "Enlace o código iframe", name: codigo, widget: text}
               - label: "Galería de fotos (opcional)"
                 name: galeria
                 widget: list
