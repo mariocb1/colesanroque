@@ -256,14 +256,17 @@ cargar().then(()=>{
   $("#serv").innerHTML=L(D.servicios).map(s=>`<div class="card"><b style="font-size:1.6rem">${H(s.emoji)}</b><h3>${H(s.nombre)}</h3>${H(s.descripcion)}</div>`).join("");
 
   const DOC=L(D.docentes);
-const ORDEN_E=["Equipo directivo","Infantil","Primaria","Especialistas","Apoyo"];
+const ORDEN_E=["Equipo directivo","Infantil","Primaria","Especialistas","Apoyo","Servicios"];
 const ORDEN_T={"Cargo":0,"Tutoría":1,"Especialidad":2};
 const funcionesDe=d=>(d.funciones||[]).slice().sort((x,y)=>(ORDEN_T[x.tipo]??9)-(ORDEN_T[y.tipo]??9)||(ORDEN_E.indexOf(x.etapa)-ORDEN_E.indexOf(y.etapa)));
 const rangoDoc=d=>Math.min(...funcionesDe(d).map(f=>ORDEN_E.indexOf(f.etapa)).filter(i=>i>=0).concat([99]));
-const dp=e=>$("#doc").innerHTML=DOC.filter(d=>funcionesDe(d).some(f=>e=="Todo el equipo"||f.etapa==e)).sort((x,y)=>rangoDoc(x)-rangoDoc(y)).map(d=>{
-  const fs=funcionesDe(d).filter(f=>e=="Todo el equipo"||f.etapa==e);
-  return `<div class="card doc">${d.foto?`<img class="foto" src="${H(d.foto)}" alt="">`:`<i>${H(d.nombre[0])}</i>`}<b>${H(d.nombre)}</b>${fs.map(f=>`<br>${H(f.texto)}`).join("")}</div>`}).join("");
-chips($("#etapas"),["Todo el equipo","Equipo directivo","Infantil","Primaria","Especialistas","Apoyo"],dp);
+const numDoc=(d,e)=>{const f=funcionesDe(d).find(x=>e=="Personal del centro"||x.etapa==e);const m=f&&(f.texto||"").match(/\d+/);return m?parseInt(m[0]):999};
+const dp=e=>$("#doc").innerHTML=DOC.filter(d=>funcionesDe(d).some(f=>e=="Personal del centro"||f.etapa==e))
+  .sort((x,y)=>(e=="Personal del centro"?rangoDoc(x)-rangoDoc(y):0)||numDoc(x,e)-numDoc(y,e)||x.nombre.localeCompare(y.nombre,"es"))
+  .map(d=>{
+    const fs=funcionesDe(d).filter(f=>e=="Personal del centro"||f.etapa==e);
+    return `<div class="card doc">${d.foto?`<img class="foto" src="${H(d.foto)}" alt="">`:`<i>${H(d.nombre[0])}</i>`}<b>${H(d.nombre)}</b>${fs.map(f=>`<br>${H(f.texto)}`).join("")}</div>`}).join("");
+chips($("#etapas"),["Personal del centro","Equipo directivo","Infantil","Primaria","Especialistas","Apoyo","Servicios"],dp);
 
   const FI=L(D.fichas), ORDEN_C=["3 años","4 años","5 años","1º","2º","3º","4º","5º","6º"], cu=[...new Set(FI.flatMap(f=>[].concat(f.curso)))].sort((a,b)=>ORDEN_C.indexOf(a)-ORDEN_C.indexOf(b));
   const pintaCurso=c=>{
