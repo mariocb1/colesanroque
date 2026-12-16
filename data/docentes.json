@@ -108,6 +108,22 @@
       ]
     },
     {
+      "nombre": "Mario",
+      "foto": "assets/docentes/mario.svg",
+      "funciones": [
+        {
+          "etapa": "Infantil",
+          "tipo": "Especialidad",
+          "texto": "Inglés"
+        },
+        {
+          "etapa": "Especialistas",
+          "tipo": "Especialidad",
+          "texto": "Inglés"
+        }
+      ]
+    },
+    {
       "nombre": "Mapi",
       "foto": "",
       "funciones": [
@@ -120,22 +136,6 @@
           "etapa": "Primaria",
           "tipo": "Tutoría",
           "texto": "Tutora de 6º"
-        },
-        {
-          "etapa": "Especialistas",
-          "tipo": "Especialidad",
-          "texto": "Inglés"
-        }
-      ]
-    },
-    {
-      "nombre": "Mario",
-      "foto": "assets/docentes/mario.svg",
-      "funciones": [
-        {
-          "etapa": "Infantil",
-          "tipo": "Especialidad",
-          "texto": "Inglés"
         },
         {
           "etapa": "Especialistas",
@@ -216,23 +216,12 @@
     },
     {
       "nombre": "Fátima",
-      "foto": "assets/docentes/fatima.svg",
+      "foto": "/assets/uploads/84679.jpg",
       "funciones": [
         {
           "etapa": "Apoyo",
           "tipo": "Especialidad",
           "texto": "Pedagogía Terapéutica (PT)"
-        }
-      ]
-    },
-    {
-      "nombre": "Laura",
-      "foto": "assets/docentes/laura.svg",
-      "funciones": [
-        {
-          "etapa": "Apoyo",
-          "tipo": "Especialidad",
-          "texto": "PTIS"
         }
       ]
     },
@@ -244,6 +233,17 @@
           "etapa": "Apoyo",
           "tipo": "Especialidad",
           "texto": "Audición y Lenguaje (AL)"
+        }
+      ]
+    },
+    {
+      "nombre": "Laura",
+      "foto": "assets/docentes/laura.svg",
+      "funciones": [
+        {
+          "etapa": "Apoyo",
+          "tipo": "Especialidad",
+          "texto": "PTIS"
         }
       ]
     },
