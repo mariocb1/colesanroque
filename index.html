@@ -67,6 +67,7 @@ footer{background:var(--noche);color:#efe8f8;padding:28px 0;font-size:.95rem}foo
 .bloque{border-radius:20px;padding:16px 16px 6px;margin:18px 0;background:var(--bg);border:3px solid var(--bc)}.bloque .asig{color:var(--bc);margin:4px 0 10px}.bloque .unidad{background:#fff;border:2px solid var(--bc);border-radius:14px}
 .desc{display:block;font-weight:400;color:#3d4d5f;font-size:.95rem;margin:-4px 0 8px}
 details.unidad{cursor:default}details.unidad summary{cursor:pointer;list-style:none;display:flex;justify-content:space-between;align-items:center}details.unidad summary::-webkit-details-marker{display:none}details.unidad summary h4::after{content:"▾";margin-left:10px;color:var(--bc)}details.unidad[open] summary h4::after{content:"▴"}details.unidad summary h4{width:100%}
+.video{margin:14px 0}.video iframe,.video video{width:100%;aspect-ratio:16/9;height:auto;border:0;border-radius:14px;background:#000}
 </style></head><body>
 <header><div class="wrap"><a class="marca" href="#inicio"><img src="assets/soy-de-san-roque.png" alt="Logo del CEIP San Roque"><b>CEIP San Roque</b></a>
 <nav aria-label="Principal"><a href="#inicio">Inicio</a><a href="#novedades">Novedades</a><a href="#blog">Blog</a><a href="#programas">Programas</a><a href="#servicios">Servicios</a><a href="#docentes">Docentes</a><a href="#recursos">Recursos</a><a href="#familias">Familias</a></nav></div></header>
@@ -147,6 +148,20 @@ function chips(el,vals,fn){
 }
 
 // Página completa de noticia o entrada: texto, galería, enlaces, anterior/siguiente y relacionadas
+function videoHtml(n){
+  let u=(n.video_url||'').trim();
+  if(!u) return '';
+  // Si se pega el código <iframe>, se toma solo la dirección
+  const m=u.match(/src="([^"]+)"/); if(m) u=m[1];
+  let src='';
+  const yt=u.match(/(?:youtube\.com\/watch\?v=|youtu\.be\/|youtube\.com\/embed\/)([\w-]{6,})/);
+  const vm=u.match(/vimeo\.com\/(?:video\/)?(\d+)/);
+  if(yt) src='https://www.youtube-nocookie.com/embed/'+yt[1];
+  else if(vm) src='https://player.vimeo.com/video/'+vm[1];
+  else if(/facebook\.com|fb\.watch/.test(u)) src='https://www.facebook.com/plugins/video.php?href='+encodeURIComponent(u)+'&show_text=false&width=560';
+  if(!src) return '';
+  return `<div class="video"><iframe src="${H(src)}" title="Vídeo" allowfullscreen allow="autoplay; clipboard-write; encrypted-media; picture-in-picture; web-share" loading="lazy" scrolling="no" style="border:none;overflow:hidden"></iframe></div>`;
+}
 function mostrarDetalle(tipo,i){
   let n=listaDe(tipo)[i];
   if(n&&tipo=="aviso") n={titulo:n.texto,fecha:n.fecha_limite,etiqueta:"Aviso",estado:"Portada",texto:n.detalle,enlace:n.enlace,emoji:"📢",galeria:[],enlaces:[]};
@@ -172,6 +187,7 @@ function mostrarDetalle(tipo,i){
   $("#det").innerHTML=`<p class="etq">${H(n.etiqueta)} · ${fd(n.fecha)}</p>
     <h2>${H(n.emoji)} ${H(n.titulo)}</h2>
     ${n.imagen?`<img class="det-img" src="${H(n.imagen)}" alt="">`:""}
+    ${videoHtml(n)}
     ${parrafos(n.texto)||parrafos(n.resumen)}
     ${galeria?`<h3>Galería</h3><div class="galeria">${galeria}</div>`:""}
     ${enlaces?`<h3>Enlaces de interés</h3><ul>${enlaces}</ul>`:""}
@@ -243,10 +259,10 @@ cargar().then(()=>{
   const dp=e=>$("#doc").innerHTML=DOC.filter(d=>e=="Todo el equipo"||d.etapa==e).map(d=>`<div class="card doc">${d.foto?`<img class="foto" src="${H(d.foto)}" alt="">`:`<i>${H(d.nombre[0])}</i>`}<b>${H(d.nombre)}</b><br>${H(d.cargo).replace(/\n/g,"<br>")}</div>`).join("");
   chips($("#etapas"),["Todo el equipo",...new Set(DOC.map(d=>d.etapa))],dp);
 
-  const FI=L(D.fichas), ORDEN_C=["3 años","4 años","5 años","1º","2º","3º","4º","5º","6º"], cu=[...new Set(FI.map(f=>f.curso))].sort((a,b)=>ORDEN_C.indexOf(a)-ORDEN_C.indexOf(b));
+  const FI=L(D.fichas), ORDEN_C=["3 años","4 años","5 años","1º","2º","3º","4º","5º","6º"], cu=[...new Set(FI.flatMap(f=>[].concat(f.curso)))].sort((a,b)=>ORDEN_C.indexOf(a)-ORDEN_C.indexOf(b));
   const pintaCurso=c=>{
     $("#bocata").textContent=c.includes("año")?"¡Vamos a jugar y aprender!":"¡A por las fichas, campeones!";
-    const fc=FI.filter(f=>f.curso==c);
+    const fc=FI.filter(f=>[].concat(f.curso).includes(c));
     const asig=[...new Set(fc.map(f=>f.area))];
     $("#rec-contenido").innerHTML=asig.map(a=>{
       const fa=fc.filter(f=>f.area==a);
