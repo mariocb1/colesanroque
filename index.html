@@ -148,26 +148,33 @@ function chips(el,vals,fn){
 }
 
 // Página completa de noticia o entrada: texto, galería, enlaces, anterior/siguiente y relacionadas
-function videoHtml(n){
-  let u=(n.video_url||'').trim();
+function embedHtml(entrada){
+  let u=(entrada||'').trim();
   if(!u) return '';
-  // Si se pega el código <iframe>, se toma solo la dirección
   const m=u.match(/src="([^"]+)"/); if(m) u=m[1];
   let src='';
   const yt=u.match(/(?:youtube\.com\/watch\?v=|youtu\.be\/|youtube\.com\/embed\/)([\w-]{6,})/);
   const vm=u.match(/vimeo\.com\/(?:video\/)?(\d+)/);
   if(yt) src='https://www.youtube-nocookie.com/embed/'+yt[1];
   else if(vm) src='https://player.vimeo.com/video/'+vm[1];
-  else if(/facebook\.com|fb\.watch/.test(u)) src='https://www.facebook.com/plugins/video.php?href='+encodeURIComponent(u)+'&show_text=false&width=560';
+  else if(/facebook\.com|fb\.watch/.test(u)){
+    const esVideo=/\/(video|videos|reel|watch)\b|fb\.watch/.test(u);
+    src=esVideo?'https://www.facebook.com/plugins/video.php?href='+encodeURIComponent(u)+'&show_text=false&width=560'
+                :'https://www.facebook.com/plugins/post.php?href='+encodeURIComponent(u)+'&show_text=true&width=500';
+  }
   if(!src) return '';
-  return `<div class="video"><iframe src="${H(src)}" title="Vídeo" allowfullscreen allow="autoplay; clipboard-write; encrypted-media; picture-in-picture; web-share" loading="lazy" scrolling="no" style="border:none;overflow:hidden"></iframe></div>`;
+  return `<div class="video"><iframe src="${H(src)}" title="Contenido insertado" allowfullscreen allow="autoplay; clipboard-write; encrypted-media; picture-in-picture; web-share" loading="lazy" scrolling="no" style="border:none;overflow:hidden"></iframe></div>`;
+}
+function videoHtml(n){
+  const lista=[].concat(n.insertar||[]).map(x=>x&&x.codigo).concat([n.video_url]).filter(Boolean);
+  return lista.map(embedHtml).join('');
 }
 function mostrarDetalle(tipo,i){
   let n=listaDe(tipo)[i];
   if(n&&tipo=="aviso") n={titulo:n.texto,fecha:n.fecha_limite,etiqueta:"Aviso",estado:"Portada",texto:n.detalle,enlace:n.enlace,emoji:"📢",galeria:[],enlaces:[]};
   if(!n||n.estado=="Borrador"||(tipo!="aviso"&&n.fecha>HOY)){$("#det").innerHTML="<p>Esta página no está disponible.</p>";$("#det-side").innerHTML="";return}
 
-  const parrafos=t=>(t||"").split(/\n\s*\n/).filter(p=>p.trim()).map(p=>`<p>${H(p.trim())}</p>`).join("");
+  const parrafos=t=>(t||"").split(/\n\s*\n/).filter(p=>p.trim()).map(p=>{const q=p.trim();return (/^https?:\/\/\S+$/.test(q)&&embedHtml(q))?embedHtml(q):`<p>${H(q)}</p>`}).join("");
   const galeria=(n.galeria||[]).filter(g=>g&&g.foto).map(g=>`<a href="${H(g.foto)}" target="_blank" rel="noopener"><img src="${H(g.foto)}" alt=""></a>`).join("");
   const enlaces=(n.enlaces||[]).filter(e=>e&&e.url).map(e=>`<li><a href="${H(e.url)}" target="_blank" rel="noopener">${H(e.texto||e.url)}</a></li>`).join("");
 
