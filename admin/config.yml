@@ -199,7 +199,7 @@ collections:
                   - label: "Etapa"
                     name: etapa
                     widget: select
-                    options: ["Equipo directivo", "Infantil", "Primaria", "Especialistas", "Apoyo"]
+                    options: ["Equipo directivo", "Infantil", "Primaria", "Especialistas", "Apoyo", "Servicios"]
                   - label: "Tipo"
                     name: tipo
                     widget: select
