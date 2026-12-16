@@ -190,12 +190,21 @@ collections:
             summary: "{{fields.nombre}}"
             fields:
               - {label: "Nombre", name: nombre, widget: string}
-              - {label: "Cargo (cada función en una línea)", name: cargo, widget: text}
-              - label: "Etapa"
-                name: etapa
-                widget: select
-                options: ["Equipo directivo", "Infantil", "Primaria", "Especialistas", "Apoyo"]
               - {label: "Foto (opcional)", name: foto, widget: image, required: false}
+              - label: "Funciones (una por cada línea)"
+                name: funciones
+                widget: list
+                summary: "{{fields.texto}}"
+                fields:
+                  - label: "Etapa"
+                    name: etapa
+                    widget: select
+                    options: ["Equipo directivo", "Infantil", "Primaria", "Especialistas", "Apoyo"]
+                  - label: "Tipo"
+                    name: tipo
+                    widget: select
+                    options: ["Cargo", "Tutoría", "Especialidad"]
+                  - {label: "Texto (ej: Tutora de 2º, Science)", name: texto, widget: string}
 
       - name: fichas
         label: "Recursos (fichas)"
