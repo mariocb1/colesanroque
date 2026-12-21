@@ -2,286 +2,287 @@
   "items": [
     {
       "nombre": "Juani",
-      "funciones": [
+      "foto": "",
+      "asignaciones": [
         {
           "etapa": "Servicios",
           "tipo": "Especialidad",
-          "texto": "Limpieza"
+          "cargo": "Limpieza"
         }
       ]
     },
     {
       "nombre": "Estefanía",
       "foto": "/assets/uploads/84623.jpg",
-      "funciones": [
+      "asignaciones": [
         {
           "etapa": "Equipo directivo",
           "tipo": "Cargo",
-          "texto": "Directora"
+          "cargo": "Directora"
         },
         {
           "etapa": "Especialistas",
           "tipo": "Especialidad",
-          "texto": "Science"
+          "cargo": "Science"
         }
       ]
     },
     {
       "nombre": "Raquel",
       "foto": "assets/docentes/raquel.svg",
-      "funciones": [
+      "asignaciones": [
         {
           "etapa": "Equipo directivo",
           "tipo": "Cargo",
-          "texto": "Jefa de estudios"
+          "cargo": "Jefa de estudios"
         }
       ]
     },
     {
       "nombre": "Alejandra",
       "foto": "assets/docentes/alejandra.svg",
-      "funciones": [
+      "asignaciones": [
         {
           "etapa": "Equipo directivo",
           "tipo": "Cargo",
-          "texto": "Secretaria"
+          "cargo": "Secretaria"
         },
         {
           "etapa": "Primaria",
           "tipo": "Tutoría",
-          "texto": "Tutora de 1º"
+          "cargo": "Tutora de 1º"
         },
         {
           "etapa": "Especialistas",
           "tipo": "Especialidad",
-          "texto": "Science"
+          "cargo": "Science"
         }
       ]
     },
     {
       "nombre": "Juani",
       "foto": "assets/docentes/juani.svg",
-      "funciones": [
+      "asignaciones": [
         {
           "etapa": "Infantil",
           "tipo": "Tutoría",
-          "texto": "Tutora de 4 años"
+          "cargo": "Tutora de 4 años"
         }
       ]
     },
     {
       "nombre": "Maribel",
       "foto": "assets/docentes/maribel.svg",
-      "funciones": [
+      "asignaciones": [
         {
           "etapa": "Infantil",
           "tipo": "Tutoría",
-          "texto": "Tutora de 5 años"
+          "cargo": "Tutora de 5 años"
         }
       ]
     },
     {
       "nombre": "Eva",
       "foto": "assets/docentes/eva.svg",
-      "funciones": [
+      "asignaciones": [
         {
           "etapa": "Infantil",
           "tipo": "Tutoría",
-          "texto": "Tutora de 3 años"
+          "cargo": "Tutora de 3 años"
         }
       ]
     },
     {
       "nombre": "Inma B.",
       "foto": "assets/docentes/inmaculada.svg",
-      "funciones": [
+      "asignaciones": [
         {
           "etapa": "Infantil",
           "tipo": "Especialidad",
-          "texto": "Psicomotricidad"
+          "cargo": "Psicomotricidad"
         },
         {
           "etapa": "Primaria",
           "tipo": "Tutoría",
-          "texto": "Tutora de 2º"
+          "cargo": "Tutora de 2º"
         },
         {
           "etapa": "Especialistas",
           "tipo": "Especialidad",
-          "texto": "Psicomotricidad"
+          "cargo": "Psicomotricidad"
         }
       ]
     },
     {
       "nombre": "Mario",
       "foto": "assets/docentes/mario.svg",
-      "funciones": [
+      "asignaciones": [
         {
           "etapa": "Infantil",
           "tipo": "Especialidad",
-          "texto": "Inglés"
+          "cargo": "Inglés"
         },
         {
           "etapa": "Especialistas",
           "tipo": "Especialidad",
-          "texto": "Inglés"
+          "cargo": "Inglés"
         }
       ]
     },
     {
       "nombre": "Mapi",
       "foto": "",
-      "funciones": [
+      "asignaciones": [
         {
           "etapa": "Infantil",
           "tipo": "Especialidad",
-          "texto": "Inglés"
+          "cargo": "Inglés"
         },
         {
           "etapa": "Primaria",
           "tipo": "Tutoría",
-          "texto": "Tutora de 6º"
+          "cargo": "Tutora de 6º"
         },
         {
           "etapa": "Especialistas",
           "tipo": "Especialidad",
-          "texto": "Inglés"
+          "cargo": "Inglés"
         }
       ]
     },
     {
       "nombre": "Paloma",
       "foto": "/assets/uploads/84815.jpg",
-      "funciones": [
+      "asignaciones": [
         {
           "etapa": "Primaria",
           "tipo": "Tutoría",
-          "texto": "Tutora de 3º"
+          "cargo": "Tutora de 3º"
         },
         {
           "etapa": "Especialistas",
           "tipo": "Especialidad",
-          "texto": "Francés"
+          "cargo": "Francés"
         }
       ]
     },
     {
       "nombre": "Ana",
       "foto": "assets/docentes/ana.svg",
-      "funciones": [
+      "asignaciones": [
         {
           "etapa": "Primaria",
           "tipo": "Tutoría",
-          "texto": "Tutoría de 4º"
+          "cargo": "Tutoría de 4º"
         },
         {
           "etapa": "Especialistas",
           "tipo": "Especialidad",
-          "texto": "Science"
+          "cargo": "Science"
         }
       ]
     },
     {
       "nombre": "Ase",
       "foto": "assets/docentes/asen.svg",
-      "funciones": [
+      "asignaciones": [
         {
           "etapa": "Primaria",
           "tipo": "Tutoría",
-          "texto": "Tutoría de 5º"
+          "cargo": "Tutoría de 5º"
         },
         {
           "etapa": "Especialistas",
           "tipo": "Especialidad",
-          "texto": "Science"
+          "cargo": "Science"
         }
       ]
     },
     {
       "nombre": "Bea",
       "foto": "/assets/uploads/84622.jpg",
-      "funciones": [
+      "asignaciones": [
         {
           "etapa": "Especialistas",
           "tipo": "Especialidad",
-          "texto": "Educación Física"
+          "cargo": "Educación Física"
         }
       ]
     },
     {
       "nombre": "María",
       "foto": "assets/docentes/maria.svg",
-      "funciones": [
+      "asignaciones": [
         {
           "etapa": "Especialistas",
           "tipo": "Especialidad",
-          "texto": "Religión"
+          "cargo": "Religión"
         }
       ]
     },
     {
       "nombre": "Fátima",
       "foto": "/assets/uploads/84679.jpg",
-      "funciones": [
+      "asignaciones": [
         {
           "etapa": "Apoyo",
           "tipo": "Especialidad",
-          "texto": "Pedagogía Terapéutica (PT)"
+          "cargo": "Pedagogía Terapéutica (PT)"
         }
       ]
     },
     {
       "nombre": "Mónica",
       "foto": "assets/docentes/monica.svg",
-      "funciones": [
+      "asignaciones": [
         {
           "etapa": "Apoyo",
           "tipo": "Especialidad",
-          "texto": "Audición y Lenguaje (AL)"
+          "cargo": "Audición y Lenguaje (AL)"
         }
       ]
     },
     {
       "nombre": "Laura",
       "foto": "assets/docentes/laura.svg",
-      "funciones": [
+      "asignaciones": [
         {
           "etapa": "Apoyo",
           "tipo": "Especialidad",
-          "texto": "PTIS"
+          "cargo": "PTIS"
         }
       ]
     },
     {
       "nombre": "Inma G.",
       "foto": "assets/docentes/inma.svg",
-      "funciones": [
+      "asignaciones": [
         {
           "etapa": "Apoyo",
           "tipo": "Especialidad",
-          "texto": "Orientadora"
+          "cargo": "Orientadora"
         }
       ]
     },
     {
       "nombre": "Gema",
       "foto": "",
-      "funciones": [
+      "asignaciones": [
         {
           "etapa": "Servicios",
           "tipo": "Especialidad",
-          "texto": "Limpieza"
+          "cargo": "Limpieza"
         }
       ]
     },
     {
       "nombre": "Encarni",
       "foto": "",
-      "funciones": [
+      "asignaciones": [
         {
           "etapa": "Servicios",
           "tipo": "Especialidad",
-          "texto": "Administrativa"
+          "cargo": "Administrativa"
         }
       ]
     }
