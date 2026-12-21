@@ -57,7 +57,7 @@ collections:
             summary: "{{fields.titulo}} ({{fields.estado}})"
             fields: &entrada
               - {label: "Título", name: "titulo", widget: "string"}
-              - {label: "Fecha", name: "fecha", widget: "datetime", date_format: "YYYY-MM-DD", time_format: false}
+              - {label: "Fecha y hora de publicación", name: "fecha", widget: "datetime", date_format: "YYYY-MM-DD", time_format: "HH:mm", format: "YYYY-MM-DD HH:mm"}
               - {label: "Etiqueta", name: "etiqueta", widget: "select", options: ["Infantil", "Primaria", "Biblioteca", "Programas", "Efemérides", "Familias", "Solidaridad", "Seguridad", "Arte", "Inglés", "Otros"]}
               - {label: "Dónde aparece", name: "estado", widget: "select", options: ["Portada", "Archivo", "Borrador"], default: "Portada"}
               - {label: "Resumen (tarjeta)", name: "resumen", widget: "text"}
