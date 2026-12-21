@@ -1,17 +1,6 @@
 {
   "items": [
     {
-      "nombre": "Juani",
-      "foto": "",
-      "asignaciones": [
-        {
-          "etapa": "Servicios",
-          "tipo": "Especialidad",
-          "cargo": "Limpieza"
-        }
-      ]
-    },
-    {
       "nombre": "Estefanía",
       "foto": "/assets/uploads/84623.jpg",
       "asignaciones": [
@@ -261,6 +250,17 @@
           "etapa": "Apoyo",
           "tipo": "Especialidad",
           "cargo": "Orientadora"
+        }
+      ]
+    },
+    {
+      "nombre": "Juani",
+      "foto": "",
+      "asignaciones": [
+        {
+          "etapa": "Servicios",
+          "tipo": "Especialidad",
+          "cargo": "Limpieza"
         }
       ]
     },
