@@ -117,7 +117,33 @@ $("#prog").innerHTML=gr.map(g=>`<h3>${H(g)}</h3><div class="grid" style="margin-
 document.querySelectorAll("[data-p]").forEach(b=>b.onclick=()=>{const p=D.programas.find(x=>x.nombre==b.dataset.p);$("#dlgc").innerHTML=`<h2>${H(p.emoji)} ${H(p.nombre)}</h2><p>${H(p.detalle)}</p><p><b>Coordina:</b> ${H(p.coordina)}</p>${p.enlace?`<p><a href="${H(p.enlace)}">Más información</a></p>`:""}`;$("#dlg").showModal()});
 $("#serv").innerHTML=D.servicios.map(s=>`<div class="card"><b style="font-size:1.6rem">${H(s.emoji)}</b><h3>${H(s.nombre)}</h3>${H(s.descripcion)}</div>`).join("");
 const ETAPAS=["Equipo directivo","Infantil","Primaria","Especialistas","Apoyo","Servicios"];
-const tarjetasDocentes=e=>D.docentes.map(d=>{const asig=(d.asignaciones||[]).filter(a=>e=="Todo el equipo"||a.etapa==e);if(!asig.length)return "";return `<div class="card doc">${d.foto?`<img class="av" src="${H(d.foto)}" alt="">`:`<i>${H(d.nombre[0])}</i>`}<b>${H(d.nombre)}</b><br>${[...new Set(asig.map(a=>a.cargo))].map(c=>H(c)).join("<br>")}</div>`}).join("");
+const CARGO_ORDEN={"Directora":1,"Jefa de estudios":2,"Secretaria":3};
+const numCurso=s=>{const m=String(s).match(/\d+/);return m?+m[0]:999};
+const esTutor=c=>/tutor/i.test(c);
+const tarjetasDocentes=e=>{
+ const comp=(a,b)=>String(a).localeCompare(String(b),"es",{sensitivity:"base"});
+ const cargosDe=(d,et)=>[...new Set((d.asignaciones||[]).filter(a=>!et||a.etapa==et).map(a=>a.cargo))];
+ const tarjeta=(d,cargos)=>`<div class="card doc">${d.foto?`<img class="av" src="${H(d.foto)}" alt="">`:`<i>${H(d.nombre[0])}</i>`}<b>${H(d.nombre)}</b><br>${cargos.map(c=>H(c)).join("<br>")}</div>`;
+ const porNombre=(x,y)=>comp(x.nombre,y.nombre);
+ const enEtapa=(et,filtro)=>D.docentes.filter(d=>cargosDe(d,et).some(filtro));
+ if(e!="Todo el equipo"){
+  let L=D.docentes.filter(d=>cargosDe(d,e).length).map(d=>({d,c:cargosDe(d,e)}));
+  if(e=="Equipo directivo") L.sort((x,y)=>((CARGO_ORDEN[x.c[0]]||99)-(CARGO_ORDEN[y.c[0]]||99))||porNombre(x.d,y.d));
+  else if(e=="Primaria") L.sort((x,y)=>(numCurso(x.c[0])-numCurso(y.c[0]))||porNombre(x.d,y.d));
+  else if(e=="Infantil") L.sort((x,y)=>{const tx=esTutor(x.c[0]),ty=esTutor(y.c[0]);if(tx!=ty)return tx?-1:1;if(tx)return numCurso(x.c[0])-numCurso(y.c[0]);return comp(x.c[0],y.c[0])||porNombre(x.d,y.d)});
+  else L.sort((x,y)=>comp(x.c[0],y.c[0])||porNombre(x.d,y.d));
+  return L.map(({d,c})=>tarjeta(d,c)).join("");
+ }
+ const dir=enEtapa("Equipo directivo",()=>true).sort((x,y)=>((CARGO_ORDEN[cargosDe(x,"Equipo directivo")[0]]||99)-(CARGO_ORDEN[cargosDe(y,"Equipo directivo")[0]]||99))||porNombre(x,y));
+ const infT=enEtapa("Infantil",esTutor).sort((x,y)=>numCurso(cargosDe(x,"Infantil").find(esTutor))-numCurso(cargosDe(y,"Infantil").find(esTutor)));
+ const priT=enEtapa("Primaria",esTutor).sort((x,y)=>numCurso(cargosDe(x,"Primaria").find(esTutor))-numCurso(cargosDe(y,"Primaria").find(esTutor)));
+ const esp=enEtapa("Especialistas",()=>true).sort((x,y)=>comp(cargosDe(x,"Especialistas")[0],cargosDe(y,"Especialistas")[0])||porNombre(x,y));
+ const apo=enEtapa("Apoyo",()=>true).sort((x,y)=>comp(cargosDe(x,"Apoyo")[0],cargosDe(y,"Apoyo")[0])||porNombre(x,y));
+ const ser=enEtapa("Servicios",()=>true).sort((x,y)=>comp(cargosDe(x,"Servicios")[0],cargosDe(y,"Servicios")[0])||porNombre(x,y));
+ const vistos=new Set();let html="";
+ [dir,infT,priT,esp,apo,ser].forEach(bloque=>bloque.forEach(d=>{if(vistos.has(d))return;vistos.add(d);html+=tarjeta(d,cargosDe(d))}));
+ return html;
+};
 chips($("#etapas"),["Todo el equipo",...ETAPAS],e=>$("#doc").innerHTML=tarjetasDocentes(e));
 const cu=["3 años","4 años","5 años","1º","2º","3º","4º","5º","6º"];const ar=c=>{const f=D.fichas.filter(x=>x.curso==c),as=[...new Set(f.map(x=>x.area))];$("#bocata").textContent=c.includes("año")?"¡Vamos a jugar y aprender!":"¡A por las fichas, campeones!";$("#areas").innerHTML=as.length?as.map(a=>`<div class="area"><h3>${H(a)}</h3>${f.filter(x=>x.area==a).map(x=>`<a href="${H(x.enlace)}" target="_blank">${H(x.titulo)}</a>`).join("")}</div>`).join(""):`<p class="pend">Próximamente</p>`};
 chips($("#cursos"),cu,ar);
