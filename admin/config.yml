@@ -112,8 +112,9 @@ collections:
                 widget: "list"
                 summary: "{{fields.etapa}}: {{fields.cargo}}"
                 fields:
-                  - {label: "Etapa", name: "etapa", widget: "select", options: ["Equipo directivo", "Infantil", "Primaria", "Especialistas", "Apoyo"]}
-                  - {label: "Cargo", name: "cargo", widget: "string"}
+                  - {label: "Etapa", name: "etapa", widget: "select", options: ["Equipo directivo", "Infantil", "Primaria", "Especialistas", "Apoyo", "Servicios"]}
+                  - {label: "Tipo", name: "tipo", widget: "select", options: ["Cargo", "Tutoría", "Especialidad"], required: false}
+                  - {label: "Cargo o especialidad (texto que se ve)", name: "cargo", widget: "string"}
 
       - name: "programas"
         label: "Planes y programas"
