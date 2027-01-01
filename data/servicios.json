@@ -3,17 +3,17 @@
     {
       "nombre": "Aula matinal",
       "emoji": "🌅",
-      "descripcion": "Atención al alumnado antes de las clases. La normativa permite abrir desde las 7:30 h."
+      "descripcion": "Atención al alumnado antes de las clases. La normativa permite abrir desde las 7:30 h. Para todos los cursos."
     },
     {
       "nombre": "Comedor escolar",
       "emoji": "🍽️",
-      "descripcion": "Servicio de comida al terminar la jornada lectiva de la mañana."
+      "descripcion": "Servicio de comida al terminar la jornada lectiva de la mañana. Para todos los cursos."
     },
     {
       "nombre": "Competencia comunicativa (bilingüismo)",
       "emoji": "🗣️",
-      "descripcion": "Refuerzo para practicar la expresión oral en inglés. Martes y miércoles por la tarde."
+      "descripcion": "Refuerzo para practicar la expresión oral en inglés. Martes y miércoles por la tarde. Para todos los cursos."
     }
   ]
 }
