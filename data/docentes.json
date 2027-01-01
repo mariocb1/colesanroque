@@ -14,7 +14,8 @@
           "tipo": "Especialidad",
           "cargo": "Science"
         }
-      ]
+      ],
+      "nombre_completo": "Dª Estefanía Peña Barranco"
     },
     {
       "nombre": "Raquel",
@@ -25,7 +26,8 @@
           "tipo": "Cargo",
           "cargo": "Jefa de estudios"
         }
-      ]
+      ],
+      "nombre_completo": "Dª Raquel Jiménez Moyano"
     },
     {
       "nombre": "Alejandra",
@@ -57,7 +59,8 @@
           "tipo": "Tutoría",
           "cargo": "Tutora de 4 años"
         }
-      ]
+      ],
+      "nombre_completo": "Dª Juani Marchal Escabias"
     },
     {
       "nombre": "Maribel",
@@ -78,8 +81,14 @@
           "etapa": "Infantil",
           "tipo": "Tutoría",
           "cargo": "Tutora de 3 años"
+        },
+        {
+          "etapa": "Coordinaciones",
+          "tipo": "Cargo",
+          "cargo": "Educación Infantil"
         }
-      ]
+      ],
+      "nombre_completo": "Dª Eva Rojo Moreno"
     },
     {
       "nombre": "Inma B.",
@@ -99,8 +108,14 @@
           "etapa": "Especialistas",
           "tipo": "Especialidad",
           "cargo": "Psicomotricidad"
+        },
+        {
+          "etapa": "Coordinaciones",
+          "tipo": "Cargo",
+          "cargo": "Primer Ciclo de Primaria"
         }
-      ]
+      ],
+      "nombre_completo": "Dª Inmaculada Bello Fernández"
     },
     {
       "nombre": "Mario",
@@ -116,7 +131,8 @@
           "tipo": "Especialidad",
           "cargo": "Inglés"
         }
-      ]
+      ],
+      "nombre_completo": "D. Mario Contreras Bueno"
     },
     {
       "nombre": "Mapi",
@@ -152,8 +168,14 @@
           "etapa": "Especialistas",
           "tipo": "Especialidad",
           "cargo": "Francés"
+        },
+        {
+          "etapa": "Coordinaciones",
+          "tipo": "Cargo",
+          "cargo": "Segundo Ciclo de Primaria"
         }
-      ]
+      ],
+      "nombre_completo": "Dª Paloma Baena Montero"
     },
     {
       "nombre": "Ana",
@@ -169,7 +191,8 @@
           "tipo": "Especialidad",
           "cargo": "Science"
         }
-      ]
+      ],
+      "nombre_completo": "Dª Ana Moral"
     },
     {
       "nombre": "Ase",
@@ -195,8 +218,14 @@
           "etapa": "Especialistas",
           "tipo": "Especialidad",
           "cargo": "Educación Física"
+        },
+        {
+          "etapa": "Coordinaciones",
+          "tipo": "Cargo",
+          "cargo": "Tercer Ciclo de Primaria"
         }
-      ]
+      ],
+      "nombre_completo": "Dª Beatriz Amaro Camacho"
     },
     {
       "nombre": "María",
@@ -217,8 +246,14 @@
           "etapa": "Apoyo",
           "tipo": "Especialidad",
           "cargo": "Pedagogía Terapéutica (PT)"
+        },
+        {
+          "etapa": "Coordinaciones",
+          "tipo": "Cargo",
+          "cargo": "Equipo de Orientación"
         }
-      ]
+      ],
+      "nombre_completo": "Dª Fátima Fuentes Santiago"
     },
     {
       "nombre": "Mónica",

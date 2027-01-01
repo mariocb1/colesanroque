@@ -21,7 +21,7 @@ nav a:hover,nav a:focus-visible{background:var(--morado);outline:none}
 .btn{display:inline-block;background:var(--oro);color:var(--tinta);font-weight:700;padding:11px 22px;border-radius:30px;text-decoration:none;border:0;cursor:pointer;font:700 1rem "Nunito","Segoe UI",sans-serif}
 .btn:hover{background:#f3cb5c}.btn.o{background:transparent;border:2px solid var(--noche);color:var(--noche)}
 section{padding:50px 0}.azul{background:var(--cielo)}.mor{background:var(--morado);color:#fff}.mor h2{color:#fff}
-.tablon{background:#fff;border:3px solid var(--noche);border-radius:14px;padding:6px 20px;margin-top:-26px;position:relative;box-shadow:6px 6px 0 var(--oro)}
+.aviso.fin{opacity:.72}.tablon{background:#fff;border:3px solid var(--noche);border-radius:14px;padding:6px 20px;margin-top:-26px;position:relative;box-shadow:6px 6px 0 var(--oro)}
 .asoma{position:absolute;right:24px;top:-52px;width:80px;height:52px;overflow:hidden}.asoma img{width:80px}
 .aviso{display:flex;gap:14px;padding:12px 0;border-bottom:1px dashed var(--cielo);align-items:baseline}.aviso:last-child{border:0}
 .fecha{background:var(--morado);color:#fff;border-radius:8px;padding:2px 10px;font-weight:700;white-space:nowrap;font-size:.88rem}.fecha.u{background:var(--rojo)}
@@ -122,21 +122,28 @@ const N=vis(D.noticias,AHORA),B=vis(D.blog,AHORA);ALL=[...N,...B];ALL.forEach((x
 $("#nov").innerHTML=portada(N).slice(0,+pr.noticias).map(tarjeta).join("");
 $("#bl").innerHTML=portada(B).slice(0,+pr.entradas).map(tarjeta).join("");
 AVISOS=D.avisos.filter(a=>a.fecha_limite>=HOY);
-$("#avisos").innerHTML=D.avisos.filter(a=>a.fecha_limite>=HOY).sort((a,b)=>a.fecha_limite.localeCompare(b.fecha_limite)).map(a=>`<div class="aviso"><span class="fecha ${a.urgente=="SI"?"u":""}">${fd(a.fecha_limite)}</span><div>${a.enlace?`<a href="${H(a.enlace)}">${H(a.texto)}</a>`:H(a.texto)}</div></div>`).join("")||"<p>Ahora mismo no hay avisos.</p>";
+const HACE30=new Date(new Date(HOY+"T12:00").getTime()-30*864e5).toISOString().slice(0,10);const pasado=a=>a.fecha_limite<HOY;
+$("#avisos").innerHTML=D.avisos.filter(a=>a.fecha_limite>=HACE30).sort((a,b)=>(pasado(a)-pasado(b))||(pasado(a)?b.fecha_limite.localeCompare(a.fecha_limite):a.fecha_limite.localeCompare(b.fecha_limite))).map(a=>pasado(a)?`<div class="aviso fin"><span class="fecha">${fd(a.fecha_limite)}</span><div><s>${H(a.texto)}</s> <b>Plazo terminado</b></div></div>`:`<div class="aviso"><span class="fecha ${a.urgente=="SI"?"u":""}">${fd(a.fecha_limite)}</span><div>${a.enlace?`<a href="${H(a.enlace)}">${H(a.texto)}</a>`:H(a.texto)}</div></div>`).join("")||"<p>Ahora mismo no hay avisos.</p>";
 archivo("#p-noticias",N);archivo("#p-entradas",B);
 const gr=[...new Set(D.programas.map(p=>p.grupo))];
 const bloque=g=>`<h3>${H(g)}</h3><div class="grid" style="margin-bottom:26px">${D.programas.filter(p=>p.grupo==g).map(p=>`<button class="card" data-p="${H(p.nombre)}"><b style="font-size:1.6rem">${H(p.emoji)}</b><h3>${H(p.nombre)}</h3>${H(p.resumen)}<br><u>Saber más</u></button>`).join("")}</div>`;const otros=gr.filter(g=>/^otros programas/i.test(g));$("#prog").innerHTML=gr.filter(g=>!otros.includes(g)).map(bloque).join("")+(otros.length?`<details class="otros"><summary>Otros programas de la Junta y europeos para centros de Primaria</summary><p>Programas a los que puede optar un centro de Primaria. Que aparezcan aquí no significa que el cole participe en todos ellos.</p>${otros.map(g=>bloque(g)).join("")}</details>`:"");
 document.querySelectorAll("[data-p]").forEach(b=>b.onclick=()=>{const p=D.programas.find(x=>x.nombre==b.dataset.p);$("#dlgc").innerHTML=`<h2>${H(p.emoji)} ${H(p.nombre)}</h2><p>${H(p.detalle)}</p>${p.coordina?`<p><b>Coordina:</b> ${H(p.coordina)}</p>`:""}${p.equipo?`<p><b>Equipo:</b> ${H(p.equipo)}</p>`:""}${p.enlace?`<p><a href="${H(p.enlace)}">Más información</a></p>`:""}`;$("#dlg").showModal()});
 $("#serv").innerHTML=D.servicios.map(s=>`<div class="card"><b style="font-size:1.6rem">${H(s.emoji)}</b><h3>${H(s.nombre)}</h3>${H(s.descripcion)}</div>`).join("");
-const ETAPAS=["Equipo directivo","Infantil","Primaria","Especialistas","Apoyo","Servicios"];
+const ETAPAS=["Equipo directivo","Infantil","Primaria","Especialistas","Apoyo","Coordinaciones","Servicios"];
 const CARGO_ORDEN={"Directora":1,"Jefa de estudios":2,"Secretaria":3};
 const numCurso=s=>{const m=String(s).match(/\d+/);return m?+m[0]:999};
 const esTutor=c=>/tutor/i.test(c);
 const tarjetasDocentes=e=>{
  const comp=(a,b)=>String(a).localeCompare(String(b),"es",{sensitivity:"base"});
- const cargosDe=(d,et)=>[...new Set((d.asignaciones||[]).filter(a=>!et||a.etapa==et).map(a=>a.cargo))];
- const tarjeta=(d,cargos)=>`<div class="card doc">${d.foto?`<img class="av" src="${H(d.foto)}" alt="">`:`<i>${H(d.nombre[0])}</i>`}<b>${H(d.nombre)}</b><br>${cargos.map(c=>H(c)).join("<br>")}</div>`;
+ const cargosDe=(d,et)=>[...new Set((d.asignaciones||[]).filter(a=>et?a.etapa==et:a.etapa!="Coordinaciones").map(a=>a.cargo))];
+ const tarjeta=(d,cargos)=>`<div class="card doc">${d.foto?`<img class="av" src="${H(d.foto)}" alt="">`:`<i>${H(d.nombre.replace(/^D[.ª]+ */,"")[0])}</i>`}<b>${H(d.nombre)}</b><br>${cargos.map(c=>H(c)).join("<br>")}</div>`;
  const porNombre=(x,y)=>comp(x.nombre,y.nombre);
+ if(e=="Coordinaciones"){
+  const m=new Map();const pon=(k,d,c)=>{if(!m.has(k))m.set(k,{d,c:[]});m.get(k).c.push(c)};
+  D.docentes.forEach(d=>cargosDe(d,e).forEach(c=>pon(d.nombre_completo||d.nombre,d,c)));
+  D.programas.filter(p=>p.coordina).forEach(p=>pon(p.coordina,D.docentes.find(d=>d.nombre_completo==p.coordina),p.nombre));
+  return [...m].sort((x,y)=>comp(x[0].replace(/^D[.ª]+ */,""),y[0].replace(/^D[.ª]+ */,""))).map(([k,{d,c}])=>tarjeta({nombre:k,foto:d&&d.foto},c)).join("");
+ }
  const enEtapa=(et,filtro)=>D.docentes.filter(d=>cargosDe(d,et).some(filtro));
  if(e!="Todo el equipo"){
   let L=D.docentes.filter(d=>cargosDe(d,e).length).map(d=>({d,c:cargosDe(d,e)}));
