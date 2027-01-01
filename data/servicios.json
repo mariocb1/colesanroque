@@ -1,29 +1,19 @@
 {
   "items": [
     {
-      "nombre": "Comedor",
-      "emoji": "🍽️",
-      "descripcion": "Comida casera cada día."
-    },
-    {
       "nombre": "Aula matinal",
       "emoji": "🌅",
-      "descripcion": "Desde primera hora, con actividades."
+      "descripcion": "Atención al alumnado antes de las clases. La normativa permite abrir desde las 7:30 h."
     },
     {
-      "nombre": "Ludoespera",
-      "emoji": "🧩",
-      "descripcion": "Juego y apoyo hasta la salida."
+      "nombre": "Comedor escolar",
+      "emoji": "🍽️",
+      "descripcion": "Servicio de comida al terminar la jornada lectiva de la mañana."
     },
     {
-      "nombre": "Biblioteca",
-      "emoji": "📖",
-      "descripcion": "El reino de Roque."
-    },
-    {
-      "nombre": "Pista polideportiva",
-      "emoji": "⚽",
-      "descripcion": "Deporte en el recreo y en extraescolares."
+      "nombre": "Competencia comunicativa (bilingüismo)",
+      "emoji": "🗣️",
+      "descripcion": "Refuerzo para practicar la expresión oral en inglés. Martes y miércoles por la tarde."
     }
   ]
 }

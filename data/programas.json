@@ -1,76 +1,364 @@
 {
   "items": [
     {
-      "nombre": "Plan de convivencia",
-      "grupo": "Proyectos del centro",
-      "emoji": "🤝",
-      "resumen": "Normas claras, resolución de conflictos y mediación entre iguales.",
-      "detalle": "El plan de convivencia recoge las normas del centro y el procedimiento para resolver los conflictos. Cada aula trabaja al comienzo de curso los acuerdos de clase, y el alumnado de 5º y 6º forma parte del equipo de mediación en el patio.\n\nLas familias pueden consultar el documento completo en secretaría y recibir información en las reuniones de inicio de curso.",
-      "coordina": "Jefatura de estudios",
-      "enlace": ""
+      "nombre": "Bilingüismo",
+      "grupo": "En nuestro cole",
+      "emoji": "🌍",
+      "resumen": "Aprendemos parte de las áreas también en inglés.",
+      "detalle": "Somos centro bilingüe: además de la asignatura de Inglés, parte del currículo se trabaja en esta lengua, por ejemplo en Science. En Andalucía lo regula la Orden de 28 de junio de 2011.",
+      "coordina": "",
+      "enlace": "https://www.juntadeandalucia.es/educacion/portales/web/programas-educativos-internacionales/ensenanza-bilingue"
     },
     {
-      "nombre": "Plan lector",
-      "grupo": "Proyectos del centro",
+      "nombre": "Biblioteca escolar",
+      "grupo": "En nuestro cole",
       "emoji": "📚",
-      "resumen": "Un tiempo diario de lectura y un club de lectura por etapas.",
-      "detalle": "El plan lector dedica quince minutos diarios a la lectura en todas las etapas. En Infantil se trabaja con cuentos y rimas; en Primaria, con clubes de lectura en los que los alumnos recomiendan libros a sus compañeros.\n\nLa biblioteca del centro presta libros cada semana, y las familias pueden colaborar con lecturas en casa.",
-      "coordina": "Equipo de biblioteca",
-      "enlace": ""
+      "resumen": "Fomento de la lectura y apoyo al aprendizaje.",
+      "detalle": "La biblioteca es un centro de recursos al servicio de toda la comunidad educativa: impulsa la lectura, enseña a buscar y usar la información y apoya el trabajo de las aulas.",
+      "coordina": "",
+      "enlace": "https://www.juntadeandalucia.es/educacion/eaprendizaje/wp-content/uploads/2026/09/Dosier-Programas-Educativos-2026-2027-2.pdf"
+    },
+    {
+      "nombre": "Plan de Igualdad",
+      "grupo": "En nuestro cole",
+      "emoji": "💜",
+      "resumen": "Educamos en igualdad, respeto y convivencia.",
+      "detalle": "Trabaja la igualdad entre mujeres y hombres, la eliminación de estereotipos y la prevención de la violencia de género, con actividades durante todo el curso.",
+      "coordina": "",
+      "enlace": "https://www.juntadeandalucia.es/educacion/eaprendizaje/wp-content/uploads/2026/09/Dosier-Programas-Educativos-2026-2027-2.pdf"
+    },
+    {
+      "nombre": "Transformación Digital Educativa (TDE)",
+      "grupo": "En nuestro cole",
+      "emoji": "💻",
+      "resumen": "Uso seguro, crítico y responsable de la tecnología.",
+      "detalle": "Se concreta en el Plan de Actuación Digital del centro, que organiza la mejora de la competencia digital del alumnado y del profesorado y la comunicación con las familias.",
+      "coordina": "",
+      "enlace": "https://www.juntadeandalucia.es/educacion/eaprendizaje/tde/"
+    },
+    {
+      "nombre": "Código Escuela 4.0",
+      "grupo": "En nuestro cole",
+      "emoji": "🤖",
+      "resumen": "Pensamiento computacional, programación y robótica.",
+      "detalle": "Acerca al alumnado de Infantil y Primaria al pensamiento computacional, la programación, la robótica y el buen uso de la inteligencia artificial.",
+      "coordina": "",
+      "enlace": "https://www.juntadeandalucia.es/educacion/eaprendizaje/wp-content/uploads/2026/09/Dosier-Programas-Educativos-2026-2027-2.pdf"
+    },
+    {
+      "nombre": "STEAM",
+      "grupo": "En nuestro cole",
+      "emoji": "🔬",
+      "resumen": "Ciencia, tecnología, ingeniería, arte y matemáticas.",
+      "detalle": "Proyectos prácticos y en equipo que unen varias áreas para despertar la curiosidad y las vocaciones científicas y tecnológicas. En el catálogo de la Junta figura como programa STEM.",
+      "coordina": "",
+      "enlace": "https://www.juntadeandalucia.es/educacion/eaprendizaje/wp-content/uploads/2026/09/Dosier-Programas-Educativos-2026-2027-2.pdf"
     },
     {
       "nombre": "Huerto escolar",
-      "grupo": "Proyectos del centro",
+      "grupo": "En nuestro cole",
       "emoji": "🥕",
-      "resumen": "Ciencias, matemáticas y responsabilidad con las plantas.",
-      "detalle": "El huerto escolar es un proyecto de aula en el que los alumnos siembran, riegan y observan el crecimiento de las plantas. Trabajan la medida, la estadística y el cuidado del medio ambiente.\n\nLos sábados por la mañana se organiza un turno de cuidado abierto a las familias.",
-      "coordina": "Tutores de 3º",
+      "resumen": "Sembramos, cuidamos y aprendemos de la naturaleza.",
+      "detalle": "El alumnado aprende en el huerto sobre las plantas, la alimentación saludable y el cuidado del medio ambiente.",
+      "coordina": "",
       "enlace": ""
     },
     {
-      "nombre": "Escuela de familias",
-      "grupo": "Formación de familias",
-      "emoji": "👨‍👩‍👧",
-      "resumen": "Charlas y talleres sobre hábitos, pantallas y convivencia.",
-      "detalle": "La escuela de familias organiza al año cuatro sesiones abiertas: hábitos de sueño, uso de pantallas, comunicación en casa y acompañamiento en los deberes. Son charlas breves, de unos cuarenta minutos, con tiempo para preguntas.\n\nLas fechas se anuncian en la sección de avisos y en el calendario.",
-      "coordina": "Orientación",
+      "nombre": "piEFcitos",
+      "grupo": "En nuestro cole",
+      "emoji": "🏃",
+      "resumen": "Vida activa y saludable desde la Educación Física.",
+      "detalle": "Proyecto de Educación Física compartido por centros de toda España para promover hábitos activos, saludables y sostenibles.",
+      "coordina": "",
       "enlace": ""
     },
     {
-      "nombre": "Plan digital",
-      "grupo": "Proyectos del centro",
-      "emoji": "💻",
-      "resumen": "Uso responsable de la tecnología y competencia digital.",
-      "detalle": "El plan digital integra la tecnología en las clases sin sustituir la escritura a mano ni el juego libre. En Primaria se trabajan la búsqueda de información, la seguridad en internet y la creación sencilla de contenidos.\n\nLas familias reciben cada trimestre una guía con consejos para usar dispositivos en casa.",
-      "coordina": "Coordinación TIC",
+      "nombre": "Plan de Convivencia",
+      "grupo": "Comunes a todos los centros",
+      "emoji": "🤝",
+      "resumen": "Normas, buen trato y resolución pacífica de conflictos.",
+      "detalle": "Forma parte del Proyecto Educativo y recoge las normas del centro y las medidas para prevenir y resolver los conflictos.",
+      "coordina": "",
       "enlace": ""
     },
     {
-      "nombre": "Bilingüismo",
-      "grupo": "Proyectos del centro",
-      "emoji": "🌍",
-      "resumen": "Inglés en Infantil y Primaria con canciones, juegos y proyectos.",
-      "detalle": "El programa de inglés incluye canciones, juegos de movimiento y pequeños proyectos. En Infantil el vocabulario se trabaja de forma oral; en Primaria se añaden lectura y escritura sencillas.\n\nLos alumnos participan cada año en una pequeña exposición en inglés para las familias.",
-      "coordina": "Departamento de Inglés",
-      "enlace": ""
-    },
-    {
-      "nombre": "Educación emocional",
-      "grupo": "Planes",
+      "nombre": "Bienestar Emocional",
+      "grupo": "Comunes a todos los centros",
       "emoji": "💛",
-      "resumen": "Reconocer emociones, gestionarlas y cuidar la convivencia.",
-      "detalle": "El programa de educación emocional trabaja cada semana una emoción diferente: alegría, enfado, miedo o tristeza. Los alumnos aprenden a reconocer lo que sienten y a pedir ayuda cuando lo necesitan.\n\nEn Infantil se usan cuentos y juegos de rol; en Primaria, diarios de emociones y asambleas de clase.",
-      "coordina": "Orientación",
+      "resumen": "Cuidado de la salud emocional del alumnado.",
+      "detalle": "Promueve las competencias sociales y emocionales, las relaciones positivas y un entorno escolar seguro.",
+      "coordina": "",
+      "enlace": "https://www.juntadeandalucia.es/educacion/eaprendizaje/wp-content/uploads/2026/09/Dosier-Programas-Educativos-2026-2027-2.pdf"
+    },
+    {
+      "nombre": "Educación Inclusiva",
+      "grupo": "Comunes a todos los centros",
+      "emoji": "🧩",
+      "resumen": "Apoyos especializados para atender a la diversidad.",
+      "detalle": "Aporta profesorado especialista en Pedagogía Terapéutica, Audición y Lenguaje y Orientación para detectar y atender las necesidades del alumnado. Incluye el programa Educación Inclusiva +.",
+      "coordina": "",
+      "enlace": "https://www.juntadeandalucia.es/educacion/eaprendizaje/wp-content/uploads/2026/09/Dosier-Programas-Educativos-2026-2027-2.pdf"
+    },
+    {
+      "nombre": "Plan de Apertura de Centros",
+      "grupo": "Comunes a todos los centros",
+      "emoji": "🏫",
+      "resumen": "El cole abre más allá del horario lectivo.",
+      "detalle": "Permite ofrecer servicios como el aula matinal, el comedor y las actividades extraescolares.",
+      "coordina": "",
+      "enlace": "https://www.juntadeandalucia.es/educacion/portals/en/web/ced/plan-apertura"
+    },
+    {
+      "nombre": "Hábitos de Vida Saludable",
+      "grupo": "Otros programas: salud y medio ambiente",
+      "emoji": "🍎",
+      "resumen": "Alimentación, actividad física y bienestar.",
+      "detalle": "Desarrolla actitudes y hábitos saludables en el alumnado. Convocatoria general, en septiembre.",
+      "coordina": "",
+      "enlace": "https://www.juntadeandalucia.es/educacion/eaprendizaje/wp-content/uploads/2026/09/Dosier-Programas-Educativos-2026-2027-2.pdf"
+    },
+    {
+      "nombre": "Consumo de Frutas, Hortalizas y Leche",
+      "grupo": "Otros programas: salud y medio ambiente",
+      "emoji": "🥛",
+      "resumen": "Reparto de alimentos saludables en el cole.",
+      "detalle": "Para Infantil y Primaria. Requiere participar en Hábitos de Vida Saludable. Convocatoria específica.",
+      "coordina": "",
+      "enlace": "https://www.juntadeandalucia.es/educacion/eaprendizaje/wp-content/uploads/2026/09/Dosier-Programas-Educativos-2026-2027-2.pdf"
+    },
+    {
+      "nombre": "Más Deporte",
+      "grupo": "Otros programas: salud y medio ambiente",
+      "emoji": "🏅",
+      "resumen": "Actividades deportivas fuera del horario escolar.",
+      "detalle": "Prioriza los entornos rurales con menos oferta extraescolar. Convocatoria específica.",
+      "coordina": "",
+      "enlace": "https://www.juntadeandalucia.es/educacion/eaprendizaje/wp-content/uploads/2026/09/Dosier-Programas-Educativos-2026-2027-2.pdf"
+    },
+    {
+      "nombre": "Red de Escuelas Promotoras de Salud",
+      "grupo": "Otros programas: salud y medio ambiente",
+      "emoji": "🩺",
+      "resumen": "La salud, integrada en la vida del centro.",
+      "detalle": "Incorpora la promoción de la salud a la organización y la cultura del centro. Convocatoria específica.",
+      "coordina": "",
+      "enlace": "https://www.juntadeandalucia.es/educacion/eaprendizaje/wp-content/uploads/2026/09/Dosier-Programas-Educativos-2026-2027-2.pdf"
+    },
+    {
+      "nombre": "Aldea",
+      "grupo": "Otros programas: salud y medio ambiente",
+      "emoji": "🌳",
+      "resumen": "Educación ambiental y cambio climático.",
+      "detalle": "Incluye líneas como Ecohuerto, para los huertos escolares. Convocatoria general, en septiembre.",
+      "coordina": "",
+      "enlace": "https://www.juntadeandalucia.es/educacion/eaprendizaje/aldea/"
+    },
+    {
+      "nombre": "Red Andaluza de Ecoescuelas",
+      "grupo": "Otros programas: salud y medio ambiente",
+      "emoji": "♻️",
+      "resumen": "Hacia un centro más sostenible.",
+      "detalle": "Trabaja los residuos, el agua, la energía y el entorno, y permite optar a la Bandera Verde. Convocatoria específica.",
+      "coordina": "",
+      "enlace": "https://www.juntadeandalucia.es/educacion/eaprendizaje/wp-content/uploads/2026/09/Dosier-Programas-Educativos-2026-2027-2.pdf"
+    },
+    {
+      "nombre": "Aulas Verdes Abiertas",
+      "grupo": "Otros programas: salud y medio ambiente",
+      "emoji": "🌿",
+      "resumen": "Patios más naturales para aprender al aire libre.",
+      "detalle": "Ofrece asesoramiento, formación y dotación económica para renaturalizar los espacios exteriores. Convocatoria específica.",
+      "coordina": "",
+      "enlace": "https://www.juntadeandalucia.es/educacion/eaprendizaje/wp-content/uploads/2026/09/Dosier-Programas-Educativos-2026-2027-2.pdf"
+    },
+    {
+      "nombre": "Comunica",
+      "grupo": "Otros programas: comunicación, arte y cultura",
+      "emoji": "🗣️",
+      "resumen": "Leer, escribir, escuchar y hablar mejor.",
+      "detalle": "Mejora la comunicación lingüística e incorpora la alfabetización audiovisual. Convocatoria general, en septiembre.",
+      "coordina": "",
+      "enlace": "https://www.juntadeandalucia.es/educacion/eaprendizaje/wp-content/uploads/2026/09/Dosier-Programas-Educativos-2026-2027-2.pdf"
+    },
+    {
+      "nombre": "aulaDjaque",
+      "grupo": "Otros programas: comunicación, arte y cultura",
+      "emoji": "♟️",
+      "resumen": "El ajedrez como herramienta educativa.",
+      "detalle": "No hace falta saber jugar: incluye formación progresiva para el profesorado. Convocatoria general, en septiembre.",
+      "coordina": "",
+      "enlace": "https://www.juntadeandalucia.es/educacion/eaprendizaje/wp-content/uploads/2026/09/Dosier-Programas-Educativos-2026-2027-2.pdf"
+    },
+    {
+      "nombre": "Programas Culturales",
+      "grupo": "Otros programas: comunicación, arte y cultura",
+      "emoji": "🎭",
+      "resumen": "Acceso del alumnado a la cultura y las artes.",
+      "detalle": "Proyectos que fomentan la participación activa y creativa en la cultura. Convocatoria general, en septiembre.",
+      "coordina": "",
+      "enlace": "https://www.juntadeandalucia.es/educacion/eaprendizaje/wp-content/uploads/2026/09/Dosier-Programas-Educativos-2026-2027-2.pdf"
+    },
+    {
+      "nombre": "Vivir y Sentir el Patrimonio",
+      "grupo": "Otros programas: comunicación, arte y cultura",
+      "emoji": "🏛️",
+      "resumen": "Conocer y valorar nuestra herencia cultural.",
+      "detalle": "Acerca el patrimonio histórico, artístico y etnográfico del entorno. Convocatoria general, en septiembre.",
+      "coordina": "",
+      "enlace": "https://www.juntadeandalucia.es/educacion/eaprendizaje/wp-content/uploads/2026/09/Dosier-Programas-Educativos-2026-2027-2.pdf"
+    },
+    {
+      "nombre": "Red de Radios Escolares",
+      "grupo": "Otros programas: comunicación, arte y cultura",
+      "emoji": "🎙️",
+      "resumen": "Radio y pódcast hechos en el cole.",
+      "detalle": "Mejora la comunicación, la competencia digital y el trabajo cooperativo. Convocatoria específica.",
+      "coordina": "",
+      "enlace": "https://www.juntadeandalucia.es/educacion/eaprendizaje/wp-content/uploads/2026/09/Dosier-Programas-Educativos-2026-2027-2.pdf"
+    },
+    {
+      "nombre": "Emprendimiento Educativo",
+      "grupo": "Otros programas: innovación",
+      "emoji": "💡",
+      "resumen": "Ideas creativas convertidas en proyectos.",
+      "detalle": "Fomenta la iniciativa, la creatividad y el trabajo en equipo. Convocatoria general, en septiembre.",
+      "coordina": "",
+      "enlace": "https://www.juntadeandalucia.es/educacion/eaprendizaje/wp-content/uploads/2026/09/Dosier-Programas-Educativos-2026-2027-2.pdf"
+    },
+    {
+      "nombre": "Investiga y Descubre",
+      "grupo": "Otros programas: innovación",
+      "emoji": "🔎",
+      "resumen": "Proyectos de ampliación fuera del horario lectivo.",
+      "detalle": "Para alumnado de 3º a 6º de Primaria con interés, motivación y capacidad. Convocatoria específica.",
+      "coordina": "",
+      "enlace": "https://www.juntadeandalucia.es/educacion/eaprendizaje/wp-content/uploads/2026/09/Dosier-Programas-Educativos-2026-2027-2.pdf"
+    },
+    {
+      "nombre": "Proyectos de investigación e innovación (PinPivMat)",
+      "grupo": "Otros programas: innovación",
+      "emoji": "🧪",
+      "resumen": "Investigación, innovación y materiales didácticos.",
+      "detalle": "Proyectos de uno o dos años desarrollados por el profesorado. Convocatoria específica.",
+      "coordina": "",
+      "enlace": "https://www.juntadeandalucia.es/educacion/eaprendizaje/wp-content/uploads/2026/09/Dosier-Programas-Educativos-2026-2027-2.pdf"
+    },
+    {
+      "nombre": "Prácticum",
+      "grupo": "Otros programas: innovación",
+      "emoji": "🎓",
+      "resumen": "Acogida de estudiantes universitarios en prácticas.",
+      "detalle": "El centro colabora en la formación de futuros docentes.",
+      "coordina": "",
+      "enlace": "https://www.juntadeandalucia.es/educacion/eaprendizaje/wp-content/uploads/2026/09/Dosier-Programas-Educativos-2026-2027-2.pdf"
+    },
+    {
+      "nombre": "Escuela Espacio de Paz",
+      "grupo": "Otros programas: convivencia, inclusión y refuerzo",
+      "emoji": "🕊️",
+      "resumen": "Red de centros que mejoran su convivencia.",
+      "detalle": "Permite compartir recursos y experiencias para mejorar el plan de convivencia. Convocatoria general.",
+      "coordina": "",
+      "enlace": "https://www.juntadeandalucia.es/educacion/eaprendizaje/wp-content/uploads/2026/09/Dosier-Programas-Educativos-2026-2027-2.pdf"
+    },
+    {
+      "nombre": "ConRed",
+      "grupo": "Otros programas: convivencia, inclusión y refuerzo",
+      "emoji": "🛡️",
+      "resumen": "Prevención del acoso y el ciberacoso.",
+      "detalle": "Forma y sensibiliza a toda la comunidad educativa. Convocatoria general, en septiembre.",
+      "coordina": "",
+      "enlace": "https://www.juntadeandalucia.es/educacion/eaprendizaje/wp-content/uploads/2026/09/Dosier-Programas-Educativos-2026-2027-2.pdf"
+    },
+    {
+      "nombre": "ADA: Alumnado Ayudante Digital",
+      "grupo": "Otros programas: convivencia, inclusión y refuerzo",
+      "emoji": "📱",
+      "resumen": "Ayuda entre iguales para un buen uso de las redes.",
+      "detalle": "El alumnado ayudante apoya a sus compañeros en el entorno digital. Convocatoria general, en septiembre.",
+      "coordina": "",
+      "enlace": "https://www.juntadeandalucia.es/educacion/eaprendizaje/wp-content/uploads/2026/09/Dosier-Programas-Educativos-2026-2027-2.pdf"
+    },
+    {
+      "nombre": "Aprendizaje-Servicio (ApS)",
+      "grupo": "Otros programas: convivencia, inclusión y refuerzo",
+      "emoji": "🫶",
+      "resumen": "Aprender ayudando a la comunidad.",
+      "detalle": "Une el aprendizaje curricular con una acción solidaria del alumnado. Convocatoria específica.",
+      "coordina": "",
+      "enlace": "https://www.juntadeandalucia.es/educacion/eaprendizaje/wp-content/uploads/2026/09/Dosier-Programas-Educativos-2026-2027-2.pdf"
+    },
+    {
+      "nombre": "Comunidades de Aprendizaje",
+      "grupo": "Otros programas: convivencia, inclusión y refuerzo",
+      "emoji": "👨‍👩‍👧",
+      "resumen": "Familias, voluntariado y profesorado, juntos.",
+      "detalle": "El centro se transforma con actuaciones educativas de éxito y la participación de la comunidad. Convocatoria específica.",
+      "coordina": "",
+      "enlace": "https://www.juntadeandalucia.es/educacion/eaprendizaje/wp-content/uploads/2026/09/Dosier-Programas-Educativos-2026-2027-2.pdf"
+    },
+    {
+      "nombre": "PROA Andalucía",
+      "grupo": "Otros programas: convivencia, inclusión y refuerzo",
+      "emoji": "✏️",
+      "resumen": "Refuerzo y apoyo educativo.",
+      "detalle": "Apoya al alumnado que necesita acciones compensatorias; incluye un plan propio para Primaria. Convocatoria específica.",
+      "coordina": "",
+      "enlace": "https://www.juntadeandalucia.es/educacion/eaprendizaje/wp-content/uploads/2026/09/Dosier-Programas-Educativos-2026-2027-2.pdf"
+    },
+    {
+      "nombre": "Refuerzo educativo en verano",
+      "grupo": "Otros programas: convivencia, inclusión y refuerzo",
+      "emoji": "☀️",
+      "resumen": "Apoyo escolar y actividades lúdicas en periodo estival.",
+      "detalle": "Refuerza las áreas instrumentales y los hábitos de estudio, con actividades lúdico-deportivas. Convocatoria específica.",
+      "coordina": "",
+      "enlace": "https://www.juntadeandalucia.es/educacion/eaprendizaje/wp-content/uploads/2026/09/Dosier-Programas-Educativos-2026-2027-2.pdf"
+    },
+    {
+      "nombre": "Pacto de Estado: prevención de la violencia de género",
+      "grupo": "Otros programas: convivencia, inclusión y refuerzo",
+      "emoji": "🎗️",
+      "resumen": "Proyectos de prevención en centros públicos.",
+      "detalle": "Impulsa la educación emocional y la resolución pacífica de conflictos. Convocatoria específica.",
+      "coordina": "",
+      "enlace": "https://www.juntadeandalucia.es/educacion/eaprendizaje/wp-content/uploads/2026/09/Dosier-Programas-Educativos-2026-2027-2.pdf"
+    },
+    {
+      "nombre": "Más Equidad",
+      "grupo": "Otros programas: convivencia, inclusión y refuerzo",
+      "emoji": "⚖️",
+      "resumen": "Más recursos para la inclusión.",
+      "detalle": "Según la línea, requiere estar en una zona con necesidades de transformación social o tener aula específica de Educación Especial, entre otros casos. Convocatoria específica.",
+      "coordina": "",
+      "enlace": "https://www.juntadeandalucia.es/educacion/eaprendizaje/wp-content/uploads/2026/09/Dosier-Programas-Educativos-2026-2027-2.pdf"
+    },
+    {
+      "nombre": "Fénix Andalucía",
+      "grupo": "Otros programas: convivencia, inclusión y refuerzo",
+      "emoji": "🔥",
+      "resumen": "Mentorías para motivar al alumnado.",
+      "detalle": "Pensado para zonas con exclusión social o riesgo de que se produzca. Convocatoria general, en septiembre.",
+      "coordina": "",
+      "enlace": "https://www.juntadeandalucia.es/educacion/eaprendizaje/wp-content/uploads/2026/09/Dosier-Programas-Educativos-2026-2027-2.pdf"
+    },
+    {
+      "nombre": "Erasmus+",
+      "grupo": "Otros programas: internacionales",
+      "emoji": "🇪🇺",
+      "resumen": "Movilidad y proyectos con centros europeos.",
+      "detalle": "Programa de la Unión Europea abierto también a los centros de Primaria.",
+      "coordina": "",
       "enlace": ""
     },
     {
-      "nombre": "Plan de igualdad",
-      "grupo": "Planes",
-      "emoji": "⚖️",
-      "resumen": "Respeto, igualdad de oportunidades y lucha contra los estereotipos.",
-      "detalle": "El plan de igualdad revisa los materiales del aula, las actividades de patio y la comunicación con las familias para evitar estereotipos. Cada curso se organiza una actividad especial en torno a una fecha significativa.\n\nEl plan se revisa cada trimestre con el claustro y el consejo escolar.",
-      "coordina": "Equipo directivo",
-      "enlace": ""
+      "nombre": "Aulas Confucio",
+      "grupo": "Otros programas: internacionales",
+      "emoji": "🏮",
+      "resumen": "Lengua y cultura chinas.",
+      "detalle": "Como lengua extranjera o actividad extraescolar. Solo se convoca si hay vacantes.",
+      "coordina": "",
+      "enlace": "https://www.juntadeandalucia.es/educacion/eaprendizaje/wp-content/uploads/2026/09/Dosier-Programas-Educativos-2026-2027-2.pdf"
     }
   ]
 }
