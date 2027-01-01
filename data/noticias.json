@@ -2,6 +2,28 @@
   "items": [
     {
       "estado": "Portada",
+      "fecha": "2027-01-11",
+      "titulo": "¡Bienvenidos al segundo trimestre!",
+      "resumen": "Comenzamos el segundo trimestre con energía renovada y muchas ganas de seguir aprendiendo juntos.",
+      "texto": "¡Bienvenidos y bienvenidas al segundo trimestre! 📚✏️\nDespués de las vacaciones de Navidad, comenzamos una nueva etapa del curso con energía renovada, ilusión y muchas ganas de seguir aprendiendo juntos.\nDamos la bienvenida a todo nuestro alumnado, a las familias y al profesorado, y os deseamos un trimestre lleno de buenos momentos.\nIremos publicando en esta web las novedades y actividades del cole.\n¡Feliz vuelta y feliz 2027!\n#soydesanroque",
+      "imagen": "assets/uploads/portada-segundo-trimestre.jpg",
+      "etiquetas": [
+        "Todo el colegio"
+      ]
+    },
+    {
+      "estado": "Portada",
+      "fecha": "2027-01-10",
+      "titulo": "¡Inauguramos nuestra página web!",
+      "resumen": "Estrenamos la nueva web del CEIP San Roque, un espacio para toda nuestra comunidad educativa.",
+      "texto": "¡Hoy inauguramos la página web del CEIP San Roque! 💻🎉\nNace como un punto de encuentro para toda nuestra comunidad educativa, con la información del cole reunida en un mismo sitio.\nEn ella encontraréis las noticias y el blog del centro, nuestros planes y programas, los servicios, el equipo docente, recursos para el alumnado y un apartado para las familias. Además, el buscador os ayudará a encontrar lo que necesitéis.\nOs invitamos a recorrerla y a visitarla a menudo para estar al día de todo lo que ocurre en el cole.\n¡Bienvenidos y bienvenidas a vuestra web!\n#soydesanroque",
+      "imagen": "assets/uploads/portada-inauguramos-web.jpg",
+      "etiquetas": [
+        "Todo el colegio"
+      ]
+    },
+    {
+      "estado": "Portada",
       "fecha": "2026-12-30",
       "titulo": "Torneo navideño interciclos",
       "emoji": "🏆",
@@ -10,7 +32,20 @@
       "video_enlace": "https://www.facebook.com/reel/29776077705352415/",
       "etiquetas": [
         "Todo el colegio"
-      ]
+      ],
+      "imagen": "assets/uploads/torneo-navideno.jpg"
+    },
+    {
+      "estado": "Portada",
+      "fecha": "2026-12-29",
+      "titulo": "Una Navidad Centenaria",
+      "resumen": "Revive en vídeo «Una Navidad Centenaria».",
+      "texto": "🎄 Una Navidad Centenaria 🎄\n#soydesanroque",
+      "imagen": "assets/uploads/navidad-centenaria.jpg",
+      "etiquetas": [
+        "Todo el colegio"
+      ],
+      "enlace": "https://www.facebook.com/reel/1747428123702963/"
     },
     {
       "estado": "Portada",
@@ -29,13 +64,71 @@
     },
     {
       "estado": "Portada",
+      "fecha": "2026-12-22",
+      "titulo": "El Paje Real visita nuestro cole",
+      "resumen": "El Paje Real de Sus Majestades los Reyes Magos de Oriente ha pasado por nuestras aulas para recoger personalmente los deseos de nuestros peques.",
+      "texto": "👑 ¡El viernes tuvimos una visita muy especial en nuestro cole! 💌✨\nEl Paje Real de Sus Majestades los Reyes Magos de Oriente ha pasado por nuestras aulas para recoger personalmente los deseos de nuestros peques. 🐫🌟\nNuestro alumnado ha vivido un momento inolvidable lleno de nervios, sonrisas e ilusión al entregarle en mano sus cartas. Además, el Paje no vino con las manos vacías y tuvo un detalle muy rico (¡y crujiente! 😋) para cada peque.\n¡Muchísimas gracias por traer tanta alegría al centro! Ahora toca portarse muy bien y esperar la noche más esperada del año. 🎁✨\n#Navidad2026\n#soydesanroque",
+      "imagen": "assets/uploads/paje-real-1.jpg",
+      "etiquetas": [
+        "Todo el colegio"
+      ],
+      "galeria": [
+        {
+          "foto": "assets/uploads/paje-real-2.jpg"
+        },
+        {
+          "foto": "assets/uploads/paje-real-3.jpg"
+        },
+        {
+          "foto": "assets/uploads/paje-real-4.jpg"
+        }
+      ]
+    },
+    {
+      "estado": "Portada",
+      "fecha": "2026-12-21",
+      "titulo": "¡Activamos el modo Navidad!",
+      "resumen": "Invitamos a todo nuestro alumnado y profesorado a venir al cole el 22 de diciembre con un toque navideño.",
+      "texto": "¡Mañana activamos el modo Navidad!\nInvitamos a todo nuestro alumnado y profesorado a venir al cole con un toque navideño: jersey, camiseta, diadema, gorro o cualquier complemento que nos ayude a llenar nuestras aulas de color, alegría y espíritu navideño. 🎅🏻🌟\n🎁 ¡Importante! No es obligatorio. Es una propuesta voluntaria para quienes quieran sumarse a esta divertida iniciativa y compartir con nosotros la ilusión de estas fechas. ❤️\n¡Despidamos el trimestre con mucha alegría y sigamos compartiendo la magia de la Navidad en nuestro cole! ¡Os esperamos con vuestro mejor espíritu navideño! 🎄✨",
+      "imagen": "assets/uploads/jersey-navideno.jpg",
+      "etiquetas": [
+        "Todo el colegio"
+      ]
+    },
+    {
+      "estado": "Portada",
+      "fecha": "2026-12-21",
+      "titulo": "Celebramos el Día de la Lectura",
+      "resumen": "El alumnado de Tercer Ciclo se convirtió en cuentacuentos por un día para leer historias a los más pequeños del colegio.",
+      "texto": "¡Celebramos el Día de la Lectura compartiendo historias! 📚\nCon motivo de la conmemoración del Día de la Lectura, el pasado 16 de diciembre, nuestro centro educativo vivió una jornada muy especial llena de magia.\nPara celebrar esta fecha tan señalada, el alumnado de Tercer Ciclo se convirtió en cuentacuentos por un día, preparando con mucha ilusión diversas historias para leérselas a los más pequeños del colegio.\nDurante la jornada, dieron vida a títulos como: \"Las jirafas no pueden bailar\", \"El monstruo de colores\", \"¿A qué sabe la luna?\", \"¡Cómo el Grinch robó la Navidad!\", \"Soy solo mía\" y \"Una nochebuena inolvidable\".\nUna experiencia enriquecedora para todos: los mayores han demostrado su responsabilidad, expresividad y entusiasmo por la lectura, mientras que los más pequeños han disfrutado escuchando con atención y asombro cada relato.\nSin duda, una actividad maravillosa para fomentar el hábito lector y estrechar lazos entre nuestro alumnado. ¡Seguimos fomentando el amor por los libros en cada rincón del cole! 📖❤️\n#DíaDeLaLectura\n#soydesanroque",
+      "imagen": "assets/uploads/dia-lectura-1.jpg",
+      "etiquetas": [
+        "Biblioteca",
+        "Tercer Ciclo",
+        "Efemérides"
+      ],
+      "galeria": [
+        {
+          "foto": "assets/uploads/dia-lectura-2.jpg"
+        },
+        {
+          "foto": "assets/uploads/dia-lectura-3.jpg"
+        },
+        {
+          "foto": "assets/uploads/dia-lectura-4.jpg"
+        }
+      ]
+    },
+    {
+      "estado": "Portada",
       "fecha": "2026-12-18",
       "texto": "Desde el área de Religión, el alumnado ha estado trabajando en la elaboración de  elementos decorativos para nuestro centro.\nA través de estas actividades manipulativas en el aula, fomentamos la expresión artística, la colaboración entre compañeros y la vivencia de los valores propios de la asignatura de una forma dinámica y participativa. Os compartimos un pequeño resumen en vídeo del proceso y del gran trabajo realizado.\n#educacionenvalores\n#soydesanroque\n\nhttps://www.facebook.com/watch/?v=1177644777983889",
       "resumen": "Desde el área de Religión, el alumnado ha estado trabajando en la elaboración de  elementos decorativos para nuestro centro.",
       "titulo": "¡Decoramos el cole!",
       "etiquetas": [
         "Todo el colegio"
-      ]
+      ],
+      "imagen": "assets/uploads/decoramos-el-cole.jpg"
     },
     {
       "estado": "Portada",
@@ -46,7 +139,8 @@
       "titulo": "Excursión al cine",
       "etiquetas": [
         "Primaria"
-      ]
+      ],
+      "imagen": "assets/uploads/excursion-cine.jpg"
     },
     {
       "resumen": "Este año hemos transformado nuestros pasillos en un auténtico cuento navideño lleno de ilusión, color y alegría. Desde Mickey, Minnie y Pluto hasta Olaf, Stitch, los siete enanitos ¡y hasta el mismísimo Grinch junto a la chimenea! Pulsa para leer la noticia.",
@@ -58,13 +152,58 @@
         }
       ],
       "video_url": "<iframe src=\"https://www.facebook.com/plugins/video.php?height=476&href=https%3A%2F%2Fwww.facebook.com%2Freel%2F1888734605710468%2F&show_text=false&width=267&t=0\" width=\"267\" height=\"476\" style=\"border:none;overflow:hidden\" scrolling=\"no\" frameborder=\"0\" allowfullscreen=\"true\" allow=\"autoplay; clipboard-write; encrypted-media; picture-in-picture; web-share\" allowFullScreen=\"true\"></iframe>",
-      "imagen": "",
+      "imagen": "assets/uploads/decora-tu-cole.jpg",
       "galeria": [],
       "titulo": "✨ ¡La magia de Disney ha llegado a nuestro cole esta Navidad con #DecoraTuCole! ✨",
       "fecha": "2026-12-15",
       "etiquetas": [
         "Todo el colegio"
       ]
+    },
+    {
+      "estado": "Portada",
+      "fecha": "2026-12-02",
+      "titulo": "Sembrando futuro en la Vía Verde",
+      "resumen": "El alumnado de cuarto y quinto ayudó a repoblar la Vía Verde con especies autóctonas junto a la asociación Campiña Viva.",
+      "texto": "🌱Sembrando futuro en la Vía Verde 🌱\nEl viernes pasado, el alumnado de cuarto y quinto vivió una jornada muy especial de la mano de @asociacioncampinaviva\nComenzamos el día con una charla muy amena en la que descubrimos por qué las plantas son tan importantes para cuidar nuestro entorno y mantener la naturaleza llena de vida. Después, pusimos rumbo a la Vía Verde, donde los más pequeños se convirtieron en auténticos guardianes del medio ambiente.\nAllí aprendieron cómo se planta con cariño y respeto, ayudando a repoblar el paisaje con especies autóctonas de nuestra tierra: pinos, encinas, lentiscos, romero y tomillo. Entre tierra, herramientas y muchas sonrisas, dieron un pequeño gran paso para que estos rincones sigan creciendo sanos y verdes.\n¡Gracias a Campiña Viva por acercar la naturaleza a nuestros peques de una forma tan viva y participativa!\n#soydesanroque #asociacióncampiñaviva #ceipsanroque",
+      "imagen": "assets/uploads/portada-via-verde.jpg",
+      "etiquetas": [
+        "Primaria",
+        "Excursiones"
+      ],
+      "video_enlace": "https://www.facebook.com/reel/981194061417984/"
+    },
+    {
+      "estado": "Portada",
+      "fecha": "2026-12-01",
+      "titulo": "Visita al Club de Petanca de Torredonjimeno",
+      "resumen": "El alumnado de tercero de Primaria y de Infantil de 5 años conoció de primera mano el deporte de la petanca.",
+      "texto": "El pasado jueves, el alumnado de tercero de Educación Primaria y de Educación Infantil de 5 años ha sido el protagonista de una nueva salida educativa al Club de Petanca de Torredonjimeno.\nSiguiendo con las visitas realizadas por otros cursos en días anteriores, hoy les ha tocado el turno a ellos para disfrutar de la experiencia de conocer este deporte de primera mano. La jornada ha vuelto a contar con la colaboración especial de Francisco Calahorro Navas y Serafín, quienes han ejercido de guías para explicarles las reglas básicas y enseñarles a dar sus primeros lanzamientos.\n#soydesanroque",
+      "imagen": "assets/uploads/portada-petanca.jpg",
+      "etiquetas": [
+        "Infantil",
+        "Primaria",
+        "Excursiones"
+      ],
+      "video_enlace": "https://www.facebook.com/reel/1467212305496741/"
+    },
+    {
+      "estado": "Portada",
+      "fecha": "2026-11-26",
+      "titulo": "25N: Día Internacional para la Eliminación de la Violencia contra la Mujer",
+      "resumen": "Nuestro cole conmemora el 25N: nacemos sin etiquetas, aprendemos a ser iguales.",
+      "texto": "💜 25N: Día Internacional para la Eliminación de la Violencia contra la Mujer 💜\n#25N\n#NacemosSinEtiquetas #AprendemosASerIguales\n#BuenTrato\n#soydesanroque",
+      "imagen": "assets/uploads/25n-arbol.jpg",
+      "etiquetas": [
+        "Igualdad",
+        "Efemérides"
+      ],
+      "galeria": [
+        {
+          "foto": "assets/uploads/25n-mural.jpg"
+        }
+      ],
+      "video_enlace": "https://www.facebook.com/reel/1659919478956042/ https://www.facebook.com/reel/1141912454919209/ https://www.facebook.com/reel/1675747637540612/"
     }
   ]
 }
