@@ -66,7 +66,7 @@ collections:
               - {label: "Galería de fotos", name: "galeria", widget: "list", required: false, fields: [{label: "Foto", name: "foto", widget: "image"}]}
               - {label: "Enlaces de interés", name: "enlaces", widget: "list", required: false, fields: [{label: "Texto", name: "texto", widget: "string"}, {label: "Dirección", name: "url", widget: "string"}]}
               - {label: "Vídeo: subir archivo (MP4, menos de 25 MB)", name: "video", widget: "file", required: false, media_folder: "assets/video", public_folder: "assets/video"}
-              - {label: "Vídeo: o pegar enlace de YouTube o Drive", name: "video_enlace", widget: "string", required: false}
+              - {label: "Vídeo: o pegar enlace de YouTube, Drive o Facebook", name: "video_enlace", widget: "string", required: false}
               - {label: "Emoji (si no hay foto)", name: "emoji", widget: "string", required: false}
               - {label: "Enlace externo (opcional)", name: "enlace", widget: "string", required: false}
 
