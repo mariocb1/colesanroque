@@ -6,7 +6,7 @@
       "emoji": "🌍",
       "resumen": "Aprendemos parte de las áreas también en inglés.",
       "detalle": "Somos centro bilingüe: además de la asignatura de Inglés, parte del currículo se trabaja en esta lengua, por ejemplo en Science. En Andalucía lo regula la Orden de 28 de junio de 2011.",
-      "coordina": "",
+      "coordina": "Mario",
       "enlace": "https://www.juntadeandalucia.es/educacion/portales/web/programas-educativos-internacionales/ensenanza-bilingue"
     },
     {
@@ -15,8 +15,9 @@
       "emoji": "📚",
       "resumen": "Fomento de la lectura y apoyo al aprendizaje.",
       "detalle": "La biblioteca es un centro de recursos al servicio de toda la comunidad educativa: impulsa la lectura, enseña a buscar y usar la información y apoya el trabajo de las aulas.",
-      "coordina": "",
-      "enlace": "https://www.juntadeandalucia.es/educacion/eaprendizaje/wp-content/uploads/2026/09/Dosier-Programas-Educativos-2026-2027-2.pdf"
+      "coordina": "Ana",
+      "enlace": "https://www.juntadeandalucia.es/educacion/eaprendizaje/wp-content/uploads/2026/09/Dosier-Programas-Educativos-2026-2027-2.pdf",
+      "equipo": "Inma B., Maribel y Ase"
     },
     {
       "nombre": "Plan de Igualdad",
@@ -24,7 +25,7 @@
       "emoji": "💜",
       "resumen": "Educamos en igualdad, respeto y convivencia.",
       "detalle": "Trabaja la igualdad entre mujeres y hombres, la eliminación de estereotipos y la prevención de la violencia de género, con actividades durante todo el curso.",
-      "coordina": "",
+      "coordina": "Juani (Infantil)",
       "enlace": "https://www.juntadeandalucia.es/educacion/eaprendizaje/wp-content/uploads/2026/09/Dosier-Programas-Educativos-2026-2027-2.pdf"
     },
     {
@@ -33,7 +34,7 @@
       "emoji": "💻",
       "resumen": "Uso seguro, crítico y responsable de la tecnología.",
       "detalle": "Se concreta en el Plan de Actuación Digital del centro, que organiza la mejora de la competencia digital del alumnado y del profesorado y la comunicación con las familias.",
-      "coordina": "",
+      "coordina": "Estefanía",
       "enlace": "https://www.juntadeandalucia.es/educacion/eaprendizaje/tde/"
     },
     {
@@ -42,7 +43,7 @@
       "emoji": "🤖",
       "resumen": "Pensamiento computacional, programación y robótica.",
       "detalle": "Acerca al alumnado de Infantil y Primaria al pensamiento computacional, la programación, la robótica y el buen uso de la inteligencia artificial.",
-      "coordina": "",
+      "coordina": "Mario",
       "enlace": "https://www.juntadeandalucia.es/educacion/eaprendizaje/wp-content/uploads/2026/09/Dosier-Programas-Educativos-2026-2027-2.pdf"
     },
     {
@@ -69,8 +70,26 @@
       "emoji": "🏃",
       "resumen": "Vida activa y saludable desde la Educación Física.",
       "detalle": "Proyecto de Educación Física compartido por centros de toda España para promover hábitos activos, saludables y sostenibles.",
-      "coordina": "",
+      "coordina": "Bea",
       "enlace": ""
+    },
+    {
+      "nombre": "Hábitos de Vida Saludable",
+      "grupo": "En nuestro cole",
+      "emoji": "🍎",
+      "resumen": "Alimentación, actividad física y bienestar.",
+      "detalle": "Desarrolla actitudes y hábitos saludables en el alumnado: alimentación, actividad física y bienestar.",
+      "coordina": "Inma B.",
+      "enlace": "https://www.juntadeandalucia.es/educacion/eaprendizaje/wp-content/uploads/2026/09/Dosier-Programas-Educativos-2026-2027-2.pdf"
+    },
+    {
+      "nombre": "Escuela Espacio de Paz",
+      "grupo": "En nuestro cole",
+      "emoji": "🕊️",
+      "resumen": "Red de centros que mejoran su convivencia.",
+      "detalle": "Formamos parte de la red andaluza de centros que comparten recursos y experiencias para mejorar la convivencia.",
+      "coordina": "Fátima",
+      "enlace": "https://www.juntadeandalucia.es/educacion/eaprendizaje/wp-content/uploads/2026/09/Dosier-Programas-Educativos-2026-2027-2.pdf"
     },
     {
       "nombre": "Plan de Convivencia",
@@ -87,7 +106,7 @@
       "emoji": "💛",
       "resumen": "Cuidado de la salud emocional del alumnado.",
       "detalle": "Promueve las competencias sociales y emocionales, las relaciones positivas y un entorno escolar seguro.",
-      "coordina": "",
+      "coordina": "Fátima",
       "enlace": "https://www.juntadeandalucia.es/educacion/eaprendizaje/wp-content/uploads/2026/09/Dosier-Programas-Educativos-2026-2027-2.pdf"
     },
     {
@@ -105,17 +124,17 @@
       "emoji": "🏫",
       "resumen": "El cole abre más allá del horario lectivo.",
       "detalle": "Permite ofrecer servicios como el aula matinal, el comedor y las actividades extraescolares.",
-      "coordina": "",
+      "coordina": "Estefanía",
       "enlace": "https://www.juntadeandalucia.es/educacion/portales/documents/270701/4600189/Resoluci%C3%B3n%20Conjunta%202026-2027.pdf/3383809b-b75e-65f7-9693-c8ec4b15e4c1?version=1.0"
     },
     {
-      "nombre": "Hábitos de Vida Saludable",
-      "grupo": "Otros programas: salud y medio ambiente",
-      "emoji": "🍎",
-      "resumen": "Alimentación, actividad física y bienestar.",
-      "detalle": "Desarrolla actitudes y hábitos saludables en el alumnado. Convocatoria general, en septiembre.",
-      "coordina": "",
-      "enlace": "https://www.juntadeandalucia.es/educacion/eaprendizaje/wp-content/uploads/2026/09/Dosier-Programas-Educativos-2026-2027-2.pdf"
+      "nombre": "Plan de Autoprotección",
+      "grupo": "Comunes a todos los centros",
+      "emoji": "🚨",
+      "resumen": "Seguridad y actuación ante emergencias.",
+      "detalle": "Organiza las medidas de prevención y la respuesta del centro ante una emergencia, para proteger al alumnado y al personal.",
+      "coordina": "Raquel",
+      "enlace": ""
     },
     {
       "nombre": "Consumo de Frutas, Hortalizas y Leche",
@@ -249,15 +268,6 @@
       "emoji": "🎓",
       "resumen": "Acogida de estudiantes universitarios en prácticas.",
       "detalle": "El centro colabora en la formación de futuros docentes.",
-      "coordina": "",
-      "enlace": "https://www.juntadeandalucia.es/educacion/eaprendizaje/wp-content/uploads/2026/09/Dosier-Programas-Educativos-2026-2027-2.pdf"
-    },
-    {
-      "nombre": "Escuela Espacio de Paz",
-      "grupo": "Otros programas: convivencia, inclusión y refuerzo",
-      "emoji": "🕊️",
-      "resumen": "Red de centros que mejoran su convivencia.",
-      "detalle": "Permite compartir recursos y experiencias para mejorar el plan de convivencia. Convocatoria general.",
       "coordina": "",
       "enlace": "https://www.juntadeandalucia.es/educacion/eaprendizaje/wp-content/uploads/2026/09/Dosier-Programas-Educativos-2026-2027-2.pdf"
     },

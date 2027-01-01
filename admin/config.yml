@@ -132,6 +132,7 @@ collections:
               - {label: "Resumen corto", name: "resumen", widget: "text"}
               - {label: "Detalle (ventana Saber más)", name: "detalle", widget: "text", required: false}
               - {label: "Coordina", name: "coordina", widget: "string", required: false}
+              - {label: "Equipo (opcional)", name: "equipo", widget: "string", required: false}
               - {label: "Enlace (opcional)", name: "enlace", widget: "string", required: false}
 
       - name: "servicios"
